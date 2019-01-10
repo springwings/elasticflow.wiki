@@ -1,0 +1,51 @@
+1 **instances Config** 
+ ** 固定字段 
+|参数字段|作用         |示例   |
+|instances|配置结点管理的实例(当前版本非自动化)|instance1,instance2|
+```xml
+#:Blank(0),Trans(1),WithCompute(2)
+instance1:1,instance2:3,instance3,...
+```
+
+2 **resource and log Files** 
+```xml
+pond=resource.xml
+instructions=instructions.xml
+log=log4j.properties 
+```
+
+3 **Http Search Service and Http Read Service** 
+```xml
+http_service_thread_pool=2000
+http_service_port=8080
+http_service_confident_port=8899
+http_service_max_idle_time=20000
+
+http_reader_thread_pool=500
+http_reader_port=8081
+http_reader_confident_port=8898
+http_reader_max_idle_time=20000
+```
+4 **Instance Config Store position** 
+```xml
+zkhost=test.host1.fn:2181,test.host2.fn:2181,test.host3.fn:2181
+zkConfigPath=/rivers/config
+zkConnectionTimeout=50000
+```
+
+5 **Job Config** 
+```xml
+pool_size=10           //线程池大小
+write_batch=false/true      //支持批量处理
+run_environment=online/beta //当前环境标识
+```
+6 **Node Config** 
+```xml
+#1 searcher service + 2 writer service + 4 http reader service + 8 instruction service
+service_level=1 
+**可选参数** 
+node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
+monitor_ip=10.100.11.12,10.100.11.13(bakup模式时必须配置，设置监控的机器列表)
+restart_shell=restart.sh(重启程序脚本位置)
+
+```
