@@ -1,8 +1,9 @@
 ```Xml
 <config> 
 
+<!--- pipe configure -->
 <dataflow alias="实例别名,多实例聚合查询">
-//定义管道参数  
+ 
 		<TransParam>
                         <!--- pipe parameters -->
                         <param>
