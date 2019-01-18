@@ -31,7 +31,8 @@
 				<value>[true|false] 默认false</value>
                <!--- Master是管理任务的任务，用于解决多管道流入同端实现流末端同步控制，需要nextJob参数配合才能实现该功能-->
 			</param>
-                       <!--- read parameters -->
+
+                       <!--- pipe start parameters -->
 			<param>
 
 				<name>readPageSize</name>
@@ -53,13 +54,9 @@
 			<param>
 				<name>readHandler</name>
 				<value>自定义readFrom数据读取处理器</value>
-			</param>
-                      <!--- compute service parameters -->
-                        <param>
-				<name>modelFrom</name>
-				<value>robot</value>
-			</param>
-                       <!--- write parameters -->
+			</param> 
+
+                       <!--- pipe end parameters -->
                        <param>
                              <name>writeMechanism</name>
                              <value>写机制(ab/time)</value>
@@ -81,7 +78,12 @@
                              <value>[true|false] 默认false,不启用多线程</value>
                         </param>
 			
-                        <!--- search service parameters -->
+                        <!--- pipe compute service parameters -->
+                        <param>
+				<name>modelFrom</name>
+				<value>robot</value>
+			</param>
+                        <!--- pipe search service parameters -->
                          <param>
 				<name>searchFrom</name>
 				<value>搜索数据位置(可选)</value>
