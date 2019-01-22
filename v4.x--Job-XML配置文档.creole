@@ -34,19 +34,13 @@
 			</param>
 
                        <!--- pipe start parameters -->
-			<param>
-
-				<name>readPageSize</name>
-
-				<value>读取每页数据量(10000)</value>
-
+			<param> 
+				<name>readPageSize</name> 
+				<value>读取每页数据量(10000)</value> 
 			</param>
-			<param>
-
-				<name>readFrom</name>
-
-				<value>读取位置</value>
-
+			<param> 
+				<name>readFrom</name> 
+				<value>读取位置</value> 
 			</param>
                         <param>
 				<name>readerPoolShareAlias</name>
@@ -121,7 +115,7 @@
              <ComputeParam> 
                        <param>
 				<name>computeModel</name>
-				<value>[flow|batch]</value>
+				<value>[flow|batch](flow模式将自动在建立一个reader指向writer同样位置)</value>
 			</param>
 		       <param>
 				<name>features</name>
