@@ -104,7 +104,7 @@
 			</param>
 			<param>
 				<name>dataScanDSL</name>
-				<value>example:<![CDATA[ sql ]]>...</value>
+				<value><![CDATA[ select * from xxx... where id>#{page_start} and id<=#{page_end} and update_time>=#{start_time} ]]>...</value>
 			</param>
 			<param>
 				<name>pageScanDSL</name>
@@ -165,10 +165,15 @@ indextype="数据类型"
 separator="数据分隔符"
 analyzer="分词器，（无，则不需要配置）" 
 paramname="存储名称，（不设置则默认为name值)"
-dsl="域额外信息，示例(k:v,k:v,...,k:v)"
+dsl="域额外信息，{json字符串}"
 paramtype="域值转置处理器(com.feiniu.field.handler)" />
 
    <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
+   <field>
+    <name>geodata</name>
+    <stored>false</stored>
+    ...
+   </field>
   </fields>
 </WriteParam>
 
