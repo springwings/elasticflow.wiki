@@ -166,7 +166,7 @@ separator="数据分隔符"
 analyzer="分词器，（无，则不需要配置）" 
 paramname="存储名称，（不设置则默认为name值)"
 dsl="域额外信息，{json字符串}"
-paramtype="域值转置处理器(com.feiniu.field.handler)" />
+paramtype="域值转置处理器(org.elasticflow.field.handler.LongRangeType)" />
 
    <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
    <field>
