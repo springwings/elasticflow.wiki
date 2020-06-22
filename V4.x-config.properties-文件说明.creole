@@ -31,6 +31,7 @@ http_reader_max_idle_time=20000
 zkhost=test.host1.fn:2181,test.host2.fn:2181,test.host3.fn:2181
 zkConfigPath=/rivers/config
 zkConnectionTimeout=50000
+use_zk=false/true(false将使用文件存储系统数据，存储使用的文件系统必须分布式，如果非分布式文件系统EF只能使用单机模式)
 ```
 
 5 **Job Config** 
