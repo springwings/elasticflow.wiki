@@ -154,6 +154,20 @@
 	<name>keyType</name>
 	<value>类型(scan/unique)</value>
    </param>
+   <param>
+	<name>dsl</name>
+	<value>
+{"attribute":"
+MERGE (n:#{subject} {_id: #{subject_id}}) SET n.#{predicate} = '#{object}', n._id= #{subject_id}
+",
+"relation":" 
+MERGE (n:#{subject} {_id: #{subject_id}}) SET n._id = #{subject_id} 
+MERGE (m:#{object} {_id: #{object_id}}) SET m._id = #{object_id} 
+MERGE (n)-[r:#{predicate}]->(m)
+"
+}
+	</value>
+   </param>
   <fields>
    <field 
 name="来源名称" 
@@ -161,7 +175,7 @@ handler="跨字段记录自定义处理器(com.feiniu.writerUnit.handler)"
 router="true/false(路由配置)"  
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
-indextype="数据类型" 
+indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
 separator="数据分隔符"
 analyzer="分词器，（无，则不需要配置）" 
 paramname="存储名称，（不设置则默认为name值)"
