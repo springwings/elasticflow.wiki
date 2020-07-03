@@ -154,6 +154,10 @@
 	<name>keyType</name>
 	<value>类型(scan/unique)</value>
    </param>
+  <param>
+	<name>dslParse</name>
+	<value>normal/condition</value>
+   </param>
    <param>
 	<name>dsl</name>
 	<value>
