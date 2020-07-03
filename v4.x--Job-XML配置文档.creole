@@ -8,8 +8,8 @@
                         <!--- pipe control parameters -->
                         <param>
 				<name>nextJob</name>
-				<value>自(例：instance1,instance2)</value>
-                                <!--- 定义关联job，结束后自动启动该job。 -->
+				<value>自定义关联job(例：instance1,instance2)</value>
+                                <!--- master控制启动该job列表。 -->
 			</param>
                         <param>
 				<name>async</name>
