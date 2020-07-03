@@ -8,15 +8,23 @@
                         <!--- pipe control parameters -->
                         <param>
 				<name>nextJob</name>
-				<value>自定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
+				<value>自(例：instance1,instance2)</value>
+                                <!--- 定义关联job，结束后自动启动该job。 -->
+			</param>
+                        <param>
+				<name>async</name>
+				<value>true/false<value>
+                                <!--- 默认false,即nextJob任务同步执行，按顺序依次执行，true则nextJob并发执行。 -->
 			</param>
 			<param>
 				<name>fullCron</name>
-				<value>全量表达式(0 5 23 2 1 ?)，默认（0 0 0 1 1 ? 2099）</value>
+				<value>全量表达式(0 5 23 2 1 ?)</value>
+                                <!--- 全量表达式，不配置则默认（0 0 0 1 1 ? 2099)即不运行。 -->
 			</param>
 			<param>
 				<name>deltaCron</name>
 				<value>增量表达式(0 1/5 * * * ?)</value>
+
 			</param> 
 			<param>
 				<name>writeTo</name>
@@ -24,13 +32,18 @@
 			</param>
 			<param>
 				<name>instanceName</name>
-				<value>实例名称，可用于控制多管道数据流入同端</value>
-                                <!--- 默认按项目名建立对应实例，若指定须是真实实例名而非别名 -->
+				<value>实例名称</value>
+                                <!--- 默认按项目名建立对应实例，若指定须是真实实例名而非别名,可用于控制多管道数据流入同端 -->
+			</param>
+                        <param>
+				<name>isMasterControl</name>
+				<value>true/false</value>
 			</param>
 			<param>
 				<name>isMaster</name>
 				<value>[true|false] 默认false</value>
-               <!--- Master是管理任务的任务，用于解决多管道流入同端实现流末端同步控制，需要nextJob参数配合才能实现该功能-->
+               <!--- Master是管理任务的任务它不处理数据不建立数据管道流，用于解决多管道流入同端实现流末端同步控制，
+                     需要nextJob参数配合才能实现该功能，配合instanceName参数可以控制多任务写入统一位置。-->
 			</param>
 
                        <!--- pipe start parameters -->
