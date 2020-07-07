@@ -1,15 +1,15 @@
 ----
 1 ** base url ** 
 ---- 
-http://xxxx:8617/search.doaction?ac=action&code=action code
+[http:]//xxxx:8617/search.doaction?ac=action&code=action_code
 
 ----
 2 ** node manage** 
 ---- 
-|名称|参数说明  | 用途 | 约束
-|addResource |    | | |
-|removeResource  |    | | |
-|getNodeConfig  |    | | |
+|名称|接口说明  | 参数说明 | 约束
+|addResource | add resource socket | type=SQL&socket={json}| type值有[SQL,NOSQL,INSTRUCTION]|
+|removeResource  | remove resource socket,Be care full,this will remove all relative instance | type=SQL&name=socketName| |
+|getNodeConfig  | get node start run configure parameters.|None | |
 |setNodeConfig  |    | | |
 |getStatus  |    | | |
 |startSearcherService  |    | | |
@@ -22,7 +22,7 @@ http://xxxx:8617/search.doaction?ac=action&code=action code
 ----
 3 ** instance manage  ** 
 ----  
-|名称|参数说明  | 用途 | 约束
+|名称|接口说明  | 参数说明 | 约束
 |getInstances |    | | |
 |getInstanceSeqs  |    | | |
 |resetInstanceState  |    | | |
