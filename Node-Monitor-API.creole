@@ -7,10 +7,10 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|addResource | add resource socket | type=SQL&socket={json}| type值范围 SQL/NOSQL/INSTRUCTION]|
-|removeResource  | remove resource socket,Be care full,this will remove all relative instance | type=SQL&name=socketName| |
+|addResource | add resource socket | type=SQL/NOSQL/INSTRUCTION&socket={json}|  |
+|removeResource  | remove resource socket | type=SQL&name=socketName| Be care full,this will remove all relative instance|
 |getNodeConfig  | get node start run configure parameters.|None | |
-|setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set| type值范围 set/remove |
+|setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set/remove |   |
 |getStatus  |get node environmental state. | None| |
 |startSearcherService  | open node searcher service | None| |
 |stopSearcherService  | stop node searcher service   | None| |
@@ -23,15 +23,15 @@
 3 ** instance manage  ** 
 ----  
 |名称|接口说明  | 参数说明 | 约束
-|getInstances |    | | |
-|getInstanceSeqs  |    | | |
-|resetInstanceState  |    | | |
-|reloadConfig  |    | | |
-|runNow  |    | | |
-|addInstance  |    | | |
-|stopInstance  |    | | |
-|resumeInstance  |    | | |
-|removeInstance  |    | | |
-|deleteInstanceData  |    | | |
-|getInstanceInfo  |    | | |
-|runCode  |    | | |
+|getInstances |  get all instances info | None | |
+|getInstanceSeqs  |  Data source level delimited sequence | instance=xxx | |
+|resetInstanceState  | reset Instance full and increment running state  | instance=xxx | |
+|reloadInstanceConfig  | reload instance configure,auto rebuild instance in memory | instance=xx&reset=true/false | reset true will recreate the instance in java from instance configure.|
+|runNow  | Perform the instance task immediately  |instance=xx&type=full/increment| |
+|addInstance  | add instance into system and add to configure also. | instance=xxx:1| |
+|stopInstance  |  stop instance job | instance=xxx&type=full/increment| |
+|resumeInstance  |  resume instance job | instance=xxx&type=full/increment| |
+|removeInstance  | remove instance from system, stop all jobs and save to configure file. | instance=xxx| |
+|deleteInstanceData  |  delete Instance Data through alias or Instance data name | instance=xxx | |
+|getInstanceInfo  |  get instance detail informations. | instance=xxx | |
+|runCode  |  run ElasticFlow CPU instruction program. | script = script content| |
