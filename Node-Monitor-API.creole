@@ -1,5 +1,5 @@
 ----
-1 ** base url ** 
+1 ** Base API Url ** 
 ---- 
 [http:]//xxxx:8617/search.doaction?ac=action&code=action_code
 
@@ -7,17 +7,17 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|addResource | add resource socket | type=SQL&socket={json}| type值有[SQL,NOSQL,INSTRUCTION]|
+|addResource | add resource socket | type=SQL&socket={json}| type值范围 SQL/NOSQL/INSTRUCTION]|
 |removeResource  | remove resource socket,Be care full,this will remove all relative instance | type=SQL&name=socketName| |
 |getNodeConfig  | get node start run configure parameters.|None | |
-|setNodeConfig  |    | | |
-|getStatus  |    | | |
-|startSearcherService  |    | | |
-|stopSearcherService  |    | | |
-|startHttpReaderServiceService  |    | | |
-|stopHttpReaderServiceService  |    | | |
-|restartNode  |    | | |
-|loadHandler  |    | | | 
+|setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set| type值范围 set/remove |
+|getStatus  |get node environmental state. | None| |
+|startSearcherService  | open node searcher service | None| |
+|stopSearcherService  | stop node searcher service   | None| |
+|startHttpReaderServiceService  |  start node http reader pipe service | None| |
+|stopHttpReaderServiceService  | stop node http reader pipe service  | None| |
+|restartNode  | restart node |None | |
+|loadHandler  |  Loading Java handler classes in real time |None | only support no dependency handler like org.elasticflow.writerUnit.handler | 
 ----
 ----
 3 ** instance manage  ** 
