@@ -17,8 +17,7 @@
 |startHttpReaderServiceService  |  start node http reader pipe service | None| |
 |stopHttpReaderServiceService  | stop node http reader pipe service  | None| |
 |restartNode  | restart node |None | |
-|loadHandler  |  Loading Java handler classes in real time |None | only support no dependency handler like
-org.elasticflow.writerUnit.handler | 
+|loadHandler  |  Loading Java handler classes in real time |None | only support no dependency handler like org.elasticflow.writerUnit.handler | 
 ----
 ----
 3 ** instance manage  ** 
