@@ -188,7 +188,7 @@ MERGE (n)-[r:#{predicate}]->(m)
   <fields>
    <field 
 name="来源名称" 
-handler="跨字段记录自定义处理器(com.feiniu.writerUnit.handler)" 
+handler="跨字段记录自定义处理器(org.elasticflow.writerUnit.handler)" 
 router="true/false(路由配置)"  
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
