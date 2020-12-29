@@ -1,9 +1,7 @@
 ```Xml
-<config> 
-
+<config>  
 <!--- pipe configure -->
-<dataflow alias="实例别名,多实例聚合查询">
- 
+<dataflow alias="实例别名,多实例聚合查询"> 
 		<TransParam>
                         <!--- pipe control parameters -->
                         <param>
@@ -185,24 +183,25 @@ MERGE (n)-[r:#{predicate}]->(m)
 }
 	</value>
    </param>
-  <fields>
+  <fields>//write fields defined
    <field 
-name="来源名称" 
-handler="跨字段记录自定义处理器(org.elasticflow.writerUnit.handler)" 
-router="true/false(路由配置)"  
+name="对应reader字段域名称" 
+handler="域处理器，可跨字段域处理(如：org.elasticflow.writerUnit.handler，可为空)" 
+router="true/false(是否为路由域，可为空)"  
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
 indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
-separator="数据分隔符"
-analyzer="分词器，（无，则不需要配置）" 
-paramname="存储名称，（不设置则默认为name值)"
-dsl="域额外信息，{json字符串},例如{'dims':'100'}"
+separator="数据分隔符，可由字符串转数组（可为空）"
+analyzer="分析器（可为空）" 
+paramname="存储名称，（不设置则默认为name值，可不配置，但不能空)"
+dsl="域额外信息，{json字符串},例如{'dims':'100'}（可为空）"
 paramtype="域值转置处理器(org.elasticflow.field.handler.LongRangeType)" /> 
-   <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
+   <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="" paramname="geo" paramtype="java.lang.String" separator="," />
    <field name="update_time" indexed="true" stored="false" indextype="long" paramname="update_time" paramtype="org.elasticflow.field.handler.LongRangeType" /> 
    <field>
     <name>geodata</name>
     <stored>false</stored>
+    <dsl>{}</dsl>
     ...
    </field>
   </fields>
@@ -223,7 +222,6 @@ paramtype="域值转置处理器(org.elasticflow.field.handler.LongRangeType)" /
 ...
 </param>
 </SearchParam>
-</dataflow>  
-
+</dataflow>   
 </config> 
 ```
