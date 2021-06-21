@@ -68,6 +68,10 @@
                              <value>写机制(ab/time)</value>
                        </param>
                        <param>
+                             <name>keepDay</name>
+                             <value>30(writeMechanism为time时，参数可配置数据保留天数)</value>
+                       </param>
+                       <param>
 				<name>writeType</name>
 				<value>[full|increment],控制单条记录写入方式,覆盖或(增量)更新</value>
 		       </param>
