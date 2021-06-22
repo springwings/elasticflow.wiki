@@ -3,7 +3,7 @@
 
 1 安装部署zookeeper，并创建“/rivers”目录(可选，如果不使用zookeeper，使用文件系统同步配置，将配置use_zk=false)
 
-2 下载 http://static.yihaodou.com/download/rivers.zip rivers包及相关文件。
+2 clone https://github.com/springwings/rivers。
 
 3 解压InstanceTemplate.zip，然后配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
   【可选，把所有文件上传到zookeeper的“/rivers”目录下】
