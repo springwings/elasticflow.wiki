@@ -17,12 +17,12 @@
 			<param>
 				<name>fullCron</name>
 				<value>全量表达式(0 5 23 2 1 ?)</value>
-                                <!--- 全量表达式，不配置则默认（0 0 0 1 1 ? 2099)即不运行。 -->
+                                <!--- 全量任务不配置则默认启动一个无效全量任务占位。 -->
 			</param>
 			<param>
 				<name>deltaCron</name>
 				<value>增量表达式(0 1/5 * * * ?)</value>
-
+                                <!--- 增量任务不配置则默认启动一个无效增量任务占位。 -->
 			</param> 
 			<param>
 				<name>writeTo</name>
