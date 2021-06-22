@@ -37,18 +37,20 @@
                         <param>
 				<name>isMasterControl</name>
 				<value>true/false</value>
+                                <!--- 预留未使用 -->
 			</param>
 			<param>
 				<name>isMaster</name>
 				<value>[true|false] 默认false</value>
-               <!--- Master是管理任务的任务它不处理数据不建立数据管道流，用于解决多管道流入同端实现流末端同步控制，
+                                <!--- true表示是虚任务，用于管理任务的任务它不处理数据不建立数据管道流，用于解决多管道流入同端实现流末端同步控制，
                      需要nextJob参数配合才能实现该功能，配合instanceName参数可以控制多任务写入统一位置。-->
 			</param>
 
                        <!--- pipe start parameters -->
 			<param> 
 				<name>readPageSize</name> 
-				<value>读取每页数据量(10000)</value> 
+				<value>10000</value> 
+                                <!--- 读取管道每次抽取的数据量 -->
 			</param>
 			<param> 
 				<name>readFrom</name> 
@@ -56,21 +58,25 @@
 			</param>
                         <param>
 				<name>readerPoolShareAlias</name>
-				<value>true/false(跨alias别名进行实例连接池共享，默认false)</value>
+				<value>true/false</value>
+                               　<!--- 当多个任务对源进行操作时，建立的链接是否通过alias别名进行连接池共享，默认false -->
 			</param>
 			<param>
 				<name>readHandler</name>
-				<value>自定义readFrom数据读取处理器</value>
+				<value>org.elasticflow.reader.handler.example</value>
+				<!--- 自定义readFrom数据读取处理器 -->
 			</param> 
 
                        <!--- pipe end parameters -->
                        <param>
                              <name>writeMechanism</name>
                              <value>写机制(ab/time)</value>
+			     <!--- ab机制主备切换模式只维持一个线上实例，time机制依照时间间隔生成新实例 -->
                        </param>
                        <param>
-                             <name>keepDay</name>
-                             <value>30(writeMechanism为time时，参数可配置数据保留天数)</value>
+                             <name>keepNums</name>
+                             <value>30d(可选值d天，m月份)</value>
+			     <!--- writeMechanism为time时，参数可配置数据保留间隔，默认30d即按天存储30个实例,30m即按月处理 -->
                        </param>
                        <param>
 				<name>writeType</name>
