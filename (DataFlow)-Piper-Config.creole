@@ -7,7 +7,7 @@
 			<param>
 				<name>logLevel</name>
 				<value>0</value>
-                                <!--- 日志级别,默认0输出所有日志,1输出warning/error 2输出error -->
+                                <!--- 日志级别,默认0输出所有info日志,1输出统计类info日志 2 关闭 -->
 			</param>
 			<param>
 				<name>fullCron</name>
