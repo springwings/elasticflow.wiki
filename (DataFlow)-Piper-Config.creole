@@ -27,7 +27,7 @@
 			<param>
 				<name>writeTo</name>
 				<value>写入位置</value>
-　　　　　　　　　　　　　　　　　　　<!-- resource中的资源名称（当使用time写机制支持多源均衡写入，此时资源名称可以多个使用","分隔）-->　　　　　　　　　　　　　　　　　　　
+　　　　　　　　　　　　　　　　　　　<!-- resource中的资源名称（当使用time写机制支持多源均衡写入，此时可以配置多个资源使用","分隔）-->　　　　　　　　　　　　　　　　　　　
 			</param>
 			<param>
 				<name>instanceName</name>
