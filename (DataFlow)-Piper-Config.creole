@@ -4,15 +4,10 @@
 <dataflow alias="实例别名,多实例聚合查询"> 
 		<TransParam>
                         <!--- pipe control parameters -->
-                        <param>
-				<name>nextJob</name>
-				<value>自定义关联job(例：instance1,instance2)</value>
-                                <!--- master控制启动该job列表。 -->
-			</param>
-                        <param>
-				<name>async</name>
-				<value>true/false<value>
-                                <!--- 默认false,即nextJob任务同步执行，按顺序依次执行，true则nextJob并发执行。 -->
+			<param>
+				<name>logLevel</name>
+				<value>0</value>
+                                <!--- 日志级别,默认0输出所有日志,1输出warning/error 2输出error -->
 			</param>
 			<param>
 				<name>fullCron</name>
@@ -45,7 +40,16 @@
                                 <!--- true表示是虚任务，用于管理任务的任务它不处理数据不建立数据管道流，用于解决多管道流入同端实现流末端同步控制，
                      需要nextJob参数配合才能实现该功能，配合instanceName参数可以控制多任务写入统一位置。-->
 			</param>
-
+			<param>
+				<name>nextJob</name>
+				<value>自定义关联job(例：instance1,instance2)</value>
+                                <!--- master控制启动该job列表。 -->
+			</param>
+                        <param>
+				<name>async</name>
+				<value>true/false<value>
+                                <!--- 默认false,即nextJob任务同步执行，按顺序依次执行，true则nextJob并发执行。 -->
+			</param>
                        <!--- pipe start parameters -->
 			<param> 
 				<name>readPageSize</name> 
