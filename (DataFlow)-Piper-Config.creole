@@ -123,18 +123,37 @@
                         <param>
 				<name>keyField</name>
 				<value>id</value>
+				<!--- 扫描主键字段，使用唯一值字段 -->
+			</param>
+                        <param>
+				<name>L2seqs</name>
+				<value>1,2,3</value>
+				<!--- 二级seq列表，可以轮流替换dataScanDSL中的#{seq}，生成多个L2seq子任务 -->
 			</param>
 			<param>
 				<name>scanField</name>
 				<value>update_time</value>
+				<!--- 增量控制字段，通常使用更新时间 -->
 			</param>
 			<param>
 				<name>dataScanDSL</name>
 				<value><![CDATA[ select * from xxx... where id>#{page_start} and id<=#{page_end} and update_time>=#{start_time} ]]>...</value>
+				<!--- 数据扫描运行内容 -->
 			</param>
 			<param>
 				<name>pageScanDSL</name>
-				<value>定义分页pageScan，其分页依据为scanField中定义的字段的值</value>
+				<value>写法类似dataScanDSL区域配置</value>
+				<!--- 定义分页pageScan，其分页依据为scanField中定义的字段的值 -->
+			</param>
+			<param>
+				<name>scanFieldType</name>
+				<value>time:second(默认)</value>
+				<!--- (data|time):(data配置y-m-d格式，time配置second|millisecond)，扫描字段类型时间戳还是日期，进行配置 -->
+			</param>
+			<param>
+				<name>handler</name>
+				<value>数据扫描辅助自定义类</value>
+				<!--- 需要自行更改reader端 -->
 			</param>
              </ReadParam> 
 
