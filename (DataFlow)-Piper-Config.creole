@@ -26,8 +26,8 @@
 			</param>
 			<param>
 				<name>instanceName</name>
-				<value>实例名称</value>
-                                <!--- 默认按项目名建立对应实例，若指定须是真实实例名而非别名,可用于控制多管道数据流入同端 -->
+				<value>实例名称（是真实实例名而非别名）</value>
+                                <!--- 默认按配置文件名建立对应实例，若指定可用于控制多管道数据写入同端，改变系统默认规则 -->
 			</param>
                         <param>
 				<name>isMasterControl</name>
