@@ -182,12 +182,20 @@
 				<name>threshold</name>
 				<value>0.001(收敛值)</value>
 			</param>
-			<stage>//定义各个阶段处理方法
-				<param>
-					<name>preprocessing</name>
-					<value>预处理函数</value>
-				</param> 
-			</stage>
+			//定义阶段处理方法
+			<param>
+				<name>preprocessing</name>
+				<value>预处理函数</value>
+			</param>
+			<param>
+				<name>postprocessing</name>
+				<value>后处理处理函数</value>
+			</param>
+				
+			<param>//定义模式
+				<name>stage</name>
+				<value>train/test/predict</value>
+			</param> 
 </ComputeParam> 
 
 <WriteParam>
