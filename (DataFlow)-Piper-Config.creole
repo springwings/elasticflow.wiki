@@ -98,12 +98,7 @@
                              <name>multiThread</name>
                              <value>[true|false] 默认false,不启用多线程</value>
                         </param>
-			
-                        <!--- pipe compute service parameters -->
-                        <param>
-				<name>modelFrom</name>
-				<value>robot</value>
-			</param>
+		 
                         <!--- pipe search service parameters -->
                          <param>
 				<name>searchFrom</name>
