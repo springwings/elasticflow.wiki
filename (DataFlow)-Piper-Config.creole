@@ -155,27 +155,49 @@
              <ComputeParam> 
                        <param>
 				<name>computeModel</name>
-				<value>[flow|batch](flow模式将自动在建立一个reader指向writer同样位置)</value>
+				<value>[flow|batch]</value>
+				<!--- (flow模式将自动在建立一个reader指向writer同样位置，单条处理方式) -->
 			</param>
+			<param>
+				<name>api</name>
+				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
+				<!--- 提供计算服务的Rest地址，配置后训练配置项都无效 -->
+			</param>
+			<param>
+				<name>apiRequest</name>
+				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
+				<!--- 定义request post的json数据,仅支持POST/JSON类型API -->
+			</param>
+			<param>
+				<name>apiResponse</name>
+				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
+				<!--- 定义Response数据的后处理以便writer处理,仅支持JSON类型response -->
+			</param>
+			<!--- start 用于训练(train)模型时需要的配置项 -->
 		       <param>
 				<name>features</name>
-				<value>特征字段</value>
+				<value>feature1,feature2</value>
+				<!--- 特征字段名使用”，“分隔 -->
 			</param>
 			<param>
 				<name>value</name>
-				<value>预测字段</value>
+				<value>label</value>
+				<!--- 标签字段名使用”，“分隔 -->
 			</param>
                         <param>
 				<name>algorithm</name>
-				<value>LogisticRegression(算法名称)</value>
+				<value>LogisticRegression</value>
+				<!--- 算法名称 -->
 			</param> 
                         <param>
 				<name>learn_rate</name>
-				<value>0.5(学习率)</value>
+				<value>0.5</value>
+				<!--- 学习率 -->
 			</param> 
 			<param>
 				<name>threshold</name>
-				<value>0.001(收敛值)</value>
+				<value>0.001</value>
+				<!--- 收敛值 -->
 			</param>
 			//定义阶段处理方法
 			<param>
@@ -186,10 +208,11 @@
 				<name>postprocessing</name>
 				<value>后处理处理函数</value>
 			</param>
-				
-			<param>//定义模式
+			<!--- end 用于训练(train)模型时需要的配置项 -->
+			<param>
 				<name>stage</name>
 				<value>train/test/predict</value>
+				<!--- 定义使用模式 -->
 			</param> 
 </ComputeParam> 
 
