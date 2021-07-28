@@ -132,7 +132,7 @@
 			</param>
 			<param>
 				<name>dataScanDSL</name>
-				<value><![CDATA[ select * from xxx... where id>#{page_start} and id<=#{page_end} and update_time>=#{start_time} ]]>...</value>
+				<value><![CDATA[ select * from xxx... where id>#{page_start} and id<=#{page_end} and update_time>=#{start_time} ]]></value>
 				<!--- 数据扫描运行内容 -->
 			</param>
 			<param>
@@ -165,12 +165,14 @@
 			</param>
 			<param>
 				<name>apiRequest</name>
-				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
+				<value><![CDATA[ 
+				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)"}}
+				]]></value>
 				<!--- 定义request post的json数据,仅支持POST/JSON类型API -->
 			</param>
 			<param>
-				<name>apiResponse</name>
-				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
+				<name>apiResponseHandler</name>
+				<value>org.elasticflow.Computer.handler</value>
 				<!--- 定义Response数据的后处理以便writer处理,仅支持JSON类型response -->
 			</param>
 			<!--- start 用于训练(train)模型时需要的配置项 -->
