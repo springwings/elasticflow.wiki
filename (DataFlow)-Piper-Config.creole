@@ -173,9 +173,21 @@
 			<param>
 				<name>apiResponse</name>
 				<value><![CDATA[ 
-				{"dataField":"data"} //data为reponse json中的存储数据的字段，内容必须json array形式
-				]]></value>
+				{"dataField":"data","type":"list"} 
+				]]></value> 
 				<!--- 定义Response数据形式，数据必须是列表形式 -->
+				<!--- data为reponse json中的存储数据的字段，内容必须json array形式 -->
+				<!--- type list表示内部数据是数组需要拆分形成多条记录-->
+			</param>
+                        <param>
+				<name>keyField</name>
+				<value>id</value>
+				<!--- 扫描主键字段，使用唯一值字段 -->
+			</param> 
+			<param>
+				<name>scanField</name>
+				<value>update_time</value>
+				<!--- 增量控制字段，通常使用更新时间 -->
 			</param>
 			<!--- start 用于训练(train)模型时需要的配置项 -->
 		       <param>
