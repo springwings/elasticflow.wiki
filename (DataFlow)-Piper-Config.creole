@@ -166,14 +166,16 @@
 			<param>
 				<name>apiRequest</name>
 				<value><![CDATA[ 
-				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)"}}
+				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)","type":"list/single"}}
 				]]></value>
 				<!--- 定义request post的json数据,仅支持POST/JSON类型API -->
 			</param>
 			<param>
 				<name>apiResponseHandler</name>
-				<value>org.elasticflow.Computer.handler</value>
-				<!--- 定义Response数据的后处理以便writer处理,仅支持JSON类型response -->
+				<value><![CDATA[ 
+				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)"}}
+				]]></value>
+				<!--- 定义Response数据的后处理与writer field匹配 -->
 			</param>
 			<!--- start 用于训练(train)模型时需要的配置项 -->
 		       <param>
