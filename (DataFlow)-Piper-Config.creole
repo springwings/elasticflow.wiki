@@ -168,14 +168,12 @@
 				<value><![CDATA[ 
 				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)","type":"list/single"}}
 				]]></value>
-				<!--- 定义request post的json数据,仅支持POST/JSON类型API -->
+				<!--- 定义request post的json数据,仅支持POST/JSON类型API，且接口必须支持batch提交 -->
 			</param>
 			<param>
 				<name>apiResponseHandler</name>
-				<value><![CDATA[ 
-				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)"}}
-				]]></value>
-				<!--- 定义Response数据的后处理与writer field匹配 -->
+				<value>datas</value>
+				<!--- Response中列表数据字段,返回必须json格式，且数据是list,如果数据直接是列表可以为空 -->
 			</param>
 			<!--- start 用于训练(train)模型时需要的配置项 -->
 		       <param>
