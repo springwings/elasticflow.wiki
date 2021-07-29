@@ -216,6 +216,8 @@
 				<value>train/test/predict</value>
 				<!--- 定义使用模式 -->
 			</param> 
+			<fields>//comupte fields defined
+			</fields>
 </ComputeParam> 
 
 <WriteParam>
