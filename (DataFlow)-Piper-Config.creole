@@ -283,6 +283,7 @@ indextype="数据类型(根据写入位置自由定义，可以支持按值条�
 separator="数据分隔符，可由字符串转数组（可为空）"
 analyzer="分析器（可为空）" 
 paramname="存储名称，（不设置则默认为name值，可不配置，但不能空)"
+defaultvalue=“默认值"
 dsl="域额外信息，{json字符串},例如{'dims':'100'}（可为空）"
 paramtype="域值转置处理器(org.elasticflow.field.handler.LongRangeType)，searcher、writer端都可使用,默认java.lang.String处理，可不写" /> 
    <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="" paramname="geo" paramtype="java.lang.String" separator="," />
