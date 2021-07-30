@@ -131,6 +131,11 @@
 				<!--- 增量控制字段，通常使用更新时间 -->
 			</param>
 			<param>
+				<name>customParams</name>
+				<value>{json}</value>
+				<!--- 用户自定义json参数，可用于扩展plugin -->
+			</param>
+			<param>
 				<name>dataScanDSL</name>
 				<value><![CDATA[ select * from xxx... where id>#{page_start} and id<=#{page_end} and update_time>=#{start_time} ]]></value>
 				<!--- 数据扫描运行内容 -->
@@ -178,6 +183,11 @@
 				<!--- 定义Response数据形式，数据必须是列表形式 -->
 				<!--- data为reponse json中的存储数据的字段，内容必须json array形式 -->
 				<!--- type list表示内部数据是数组需要拆分形成多条记录-->
+			</param>
+			<param>
+				<name>customParams</name>
+				<value>{json}</value>
+				<!--- 用户自定义json参数，可用于扩展plugin -->
 			</param>
                         <param>
 				<name>keyField</name>
@@ -248,7 +258,7 @@
 	<value>normal/condition</value>
    </param>
    <param>
-	<name>dsl</name>
+	<name>customParams</name>
 	<value>
 {"attribute":"
 MERGE (n:#{subject} {_id: #{subject_id}}) SET n.#{predicate} = '#{object}', n._id= #{subject_id}
@@ -260,6 +270,7 @@ MERGE (n)-[r:#{predicate}]->(m)
 "
 }
 	</value>
+<!--- 用户自定义json参数，可用于扩展plugin -->
    </param>
   <fields>//write fields defined
    <field 
