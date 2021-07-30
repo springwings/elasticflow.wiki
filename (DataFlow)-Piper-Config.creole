@@ -66,7 +66,7 @@
                                　<!--- 当多个任务对源进行操作时，建立的链接是否通过alias别名进行连接池共享，默认false -->
 			</param>
 			<param>
-				<name>readHandler</name>
+				<name>customReader</name>
 				<value>org.elasticflow.reader.handler.example</value>
 				<!--- 自定义readFrom数据读取处理器 -->
 			</param> 
@@ -91,7 +91,7 @@
 				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
 			</param>
                        <param>
-				<name>writeHandler</name>
+				<name>customWriter</name>
 				<value>自定义writeTo数据写入处理器</value>
 			</param>
                         <param>
@@ -109,7 +109,7 @@
 				<value>[true|false] (跨alias别名进行实例连接池共享，默认true)</value>
 			</param>
                         <param>
-				<name>searcherHandler</name>
+				<name>customSearcher</name>
 				<value>自定义searcher数据处理器</value>
 			</param>  
 		</TransParam>
