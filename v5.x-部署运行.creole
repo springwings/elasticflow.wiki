@@ -15,6 +15,8 @@
 5 运行 "sh start.sh" 
 
 注意：start.sh脚本中的-Dconfig参数为config_example的地址"file:/opt/config_example",windows系统配置"-Dconfig=file:/D:/_data/config"
+-Dnodeid=1 节点id全局唯一
+-Dplugin=/opt/plugin  插件目录地址
 ----
  **2 安装注意 **
 ----
