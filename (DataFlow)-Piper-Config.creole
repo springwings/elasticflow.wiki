@@ -155,6 +155,8 @@
 				<value>数据扫描辅助自定义类</value>
 				<!--- 需要自行更改reader端 -->
 			</param>
+			<fields>//read fields defined
+			</fields>
              </ReadParam> 
 
              <ComputeParam> 
