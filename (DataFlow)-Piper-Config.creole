@@ -171,6 +171,11 @@
 				<!--- 提供计算服务的Rest地址，配置后训练配置项都无效 -->
 			</param>
 			<param>
+				<name>apiRequestMaxDatas</name>
+				<value>60</value>
+				<!--- 定义request post中的最大数据条数 -->
+			</param>
+			<param>
 				<name>apiRequest</name>
 				<value><![CDATA[ 
 				{"data":{"usefieldname":"field","handler":"处理方法(java.lang.String)","type":"list/single"}}
