@@ -74,8 +74,8 @@
                        <!--- pipe end parameters -->
                        <param>
                              <name>writeMechanism</name>
-                             <value>写机制(ab/time)</value>
-			     <!--- ab机制主备切换模式只维持一个线上实例，time机制依照时间间隔生成新实例 -->
+                             <value>写机制(ab/time/norm)</value>
+			     <!--- ab机制主备切换模式只维持一个线上实例，time机制依照时间间隔生成新实例,norm机制单一实例 -->
                        </param>
                        <param>
                              <name>keepNums</name>
