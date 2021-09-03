@@ -12,6 +12,7 @@ instance1:1,instance2:3,instance3,...
 pond=resource.xml
 instructions=instructions.xml
 log=log4j.properties 
+send_mail=false  #Send error message
 ```
 
 3 **Http Search Service and Http Read Service** 
