@@ -11,6 +11,7 @@
 |removeResource  | remove resource socket | type=SQL&name=socketName| Be care full,this will remove all relative instance|
 |getNodeConfig  | get node start run configure parameters.|None | |
 |setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set/remove |   |
+|cloneInstance  |Clone one of the instances。 | instance=test&new_instance_name=test_new| |
 |getStatus  |get node environmental state. | None| |
 |startSearcherService  | open node searcher service | None| |
 |stopSearcherService  | stop node searcher service   | None| |
