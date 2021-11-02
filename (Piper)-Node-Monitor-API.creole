@@ -25,6 +25,7 @@
 |名称|接口说明  | 参数说明 | 约束
 |getInstances |  get all instances info | None | |
 |getInstanceSeqs  |  Data source level delimited sequence | instance=xxx | |
+|cloneInstance  |Clone one of the instances。 | instance=test&new_instance_name=test_new| |
 |resetInstanceState  | reset Instance full and increment running state  | instance=xxx | |
 |reloadInstanceConfig  | reload instance configure,auto rebuild instance in memory | instance=xx&reset=true/false | reset true will recreate the instance in java from instance configure.|
 |runNow  | Perform the instance task immediately  |instance=xx&type=full/increment| |
