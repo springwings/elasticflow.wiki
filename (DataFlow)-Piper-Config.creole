@@ -282,7 +282,7 @@ MERGE (n)-[r:#{predicate}]->(m)
   <fields>//write fields defined
    <field 
 name="对应reader字段域名称" 
-handler="写入前域处理器，可跨字段域处理(如：org.elasticflow.writerUnit.handler，可为空)" 
+handler="进入管道前域处理器，可跨字段域处理(如：org.elasticflow.writerUnit.handler，可为空)" 
 router="true/false(是否为路由域，可为空)"  
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
@@ -293,7 +293,7 @@ paramname="存储名称，（不设置则默认为name值，可不配置，但�
 defaultvalue="域默认填充值"
 dsl="域额外扩展信息，{json字符串},例如{'dims':'100'}（可为空）"
 customParams="用户自定义json参数，可用于扩展plugin,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
-paramtype="域值转置处理器(org.elasticflow.field.handler.LongRangeType)，searcher、writer端都可使用,默认java.lang.String处理，可不写" /> 
+paramtype="写入目标端时的处理器(org.elasticflow.field.handler.LongRangeType)，searcher、writer端都可使用,默认java.lang.String处理，可不写" /> 
    <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="" paramname="geo" paramtype="java.lang.String" separator="," />
    <field name="update_time" indexed="true" stored="false" indextype="long" paramname="update_time" paramtype="org.elasticflow.field.handler.LongRangeType" /> 
    <field>
