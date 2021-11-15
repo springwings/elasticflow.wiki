@@ -1,6 +1,7 @@
 ----
 1 ** Base API Url ** 
 ---- 
+[GET/POST],POST则json格式
 [http:]//xxxx:8617/efm.doaction?ac=action&code=action_code
 
 ----
@@ -36,3 +37,4 @@
 |deleteInstanceData  |  delete Instance Data through alias or Instance data name | instance=xxx | |
 |getInstanceInfo  |  get instance detail informations. | instance=xxx | |
 |runCode  |  run ElasticFlow CPU instruction program. | script = script content| |
+|setInstancePipeConfig| Modify node information in task configuration | instance=xxx&param.name=TransParam.multiThread&param.value=false | |
