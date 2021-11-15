@@ -34,9 +34,8 @@
 |addInstance  | add instance into system and add to configure also. | instance=xxx:1| |
 |stopInstance  |  stop instance job | instance=xxx&type=full/increment| |
 |resumeInstance  |  resume instance job | instance=xxx&type=full/increment| |
-|removeInstance  | remove instance from system, stop all jobs and save to configure file. | instance=xxx| |
+|removeInstance  | remove instance stop relate jobs and save to configure file. | instance=xxx| |
 |deleteInstanceData  |  delete Instance Data through alias or Instance data name | instance=xxx | |
 |getInstanceInfo  |  get instance detail informations. | instance=xxx | |
 |runCode  |  run ElasticFlow CPU instruction program. | script = script content| |
-|setInstancePipeConfig| Modify node information in task configuration | instance=xxx&param.name=TransParam.multiThread&
-param.value=false | |
+|setInstancePipeConfig| Modify task xml configuration | instance=xxx&param.name=TransParam.multiThread&param.value=false | |
