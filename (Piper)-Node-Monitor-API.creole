@@ -2,6 +2,7 @@
 1 ** Base API Url ** 
 ---- 
 [GET/POST],POST则json格式
+
 [http:]//xxxx:8617/efm.doaction?ac=action&code=action_code
 
 ----
