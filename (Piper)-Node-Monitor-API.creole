@@ -38,4 +38,5 @@
 |deleteInstanceData  |  delete Instance Data through alias or Instance data name | instance=xxx | |
 |getInstanceInfo  |  get instance detail informations. | instance=xxx | |
 |runCode  |  run ElasticFlow CPU instruction program. | script = script content| |
-|setInstancePipeConfig| Modify node information in task configuration | instance=xxx&param.name=TransParam.multiThread&param.value=false | |
+|setInstancePipeConfig| Modify node information in task configuration | instance=xxx&param.name=TransParam.multiThread&
+param.value=false | |
