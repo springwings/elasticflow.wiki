@@ -51,6 +51,6 @@ restart_shell=restart.sh(重启程序脚本位置)
 #set master host will enter the distribute mode
 master_host=localhost
 distribute_run=false
-#分布式运行时，最小的slave节点
+#分布式运行时，最少的slave节点
 min_nodes=1
 ```
