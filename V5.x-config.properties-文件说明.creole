@@ -4,7 +4,7 @@
 |instances|配置结点管理的实例(当前版本非自动化)|instance1,instance2|
 ```xml
 #:Blank(0),Trans(1),WithCompute(2)
-instance1:1,instance2:3,instance3,...
+instance1:1,instance2:3,instance3,instance4,instance5:1,...
 ```
 
 2 **resource and log Files** 
