@@ -1,5 +1,8 @@
 |参数字段|作用         |示例   |
-|instances|配置结点管理的实例(当前版本非自动化)|instance1,instance2|
+|instances|配置结点管理的实例,如果分布式配置在master节点上由其分发|instance1,instance2|
+|pond|资源池配置文件路径|resource.xml|
+|instructions|定时运行指令集配置文件路径|instructions.xml|
+|send_mail|发送告警邮件，主要针对任务出现异常通知|false|
 
 1 **instances Config** 
 ```xml
