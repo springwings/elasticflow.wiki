@@ -1,7 +1,7 @@
-1 **instances Config** 
- ** 固定字段 
 |参数字段|作用         |示例   |
 |instances|配置结点管理的实例(当前版本非自动化)|instance1,instance2|
+
+1 **instances Config** 
 ```xml
 #:Blank(0),Trans(1),WithCompute(2)
 instance1:1,instance2:3,instance3,instance4,instance5:1,...
