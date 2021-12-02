@@ -9,3 +9,4 @@
 |mailConfig.properties| 告警邮件配置|None|
 
 ---- 
+这些文件配置示例，可以参考项目中提供的config.tar.xz与InstanceTemplate.zip
