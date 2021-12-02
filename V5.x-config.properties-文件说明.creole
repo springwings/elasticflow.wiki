@@ -44,12 +44,12 @@ run_environment=online/beta //当前环境标识
 ```xml
 #1 searcher service + 2 writer service + 4 http reader service + 8 instruction service
 service_level=1 
-**可选参数** 
-node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
+**可选参数**  
 monitor_ip=10.100.11.12,10.100.11.13(bakup模式时必须配置，设置监控的机器列表)
 restart_shell=restart.sh(重启程序脚本位置)
 
 #set master host will enter the distribute mode
+node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
 node_ip=192.168.1.3      //节点ip
 master_host=192.168.1.2    //主节点ip
 distribute_run=false
