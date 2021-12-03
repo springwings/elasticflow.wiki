@@ -1,4 +1,4 @@
- ** 1 Rivers项目配置与部署流程**
+ ** 1 ElasticFlow 部署**
 ----
 
 1 安装部署zookeeper，并创建“/rivers”目录(可选，如果不使用zookeeper，使用文件系统同步配置，将配置use_zk=false)
@@ -29,6 +29,13 @@
 8618-8619 系统集群通信,数据同步使用端口 （该端口不可配置）
 
 ----
- **3 打包 **
+ **3 分布式部署 **
+----
+分布式部署需要注意端口占用
+分布式部署采用Master/Slave模式，一台Master节点,N台Slave节点，Slave节点全部指向Master节点
+为了安全可以配置一台Backup节点监控Master
+此外需要注意node_id配置，需要手动指定当前机器的IP地址
+----
+ **4 打包 **
 ----
 assembly:assembly =》jar
