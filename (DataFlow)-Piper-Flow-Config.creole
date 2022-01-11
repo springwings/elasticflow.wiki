@@ -1,7 +1,7 @@
 ```Xml
 <config>  
 <!--- pipe configure -->
-<dataflow alias="实例别名,多实例聚合查询">  
+<dataflow alias="实例别名,多实例聚合查询(searcher)">  
 		<TransParam>
                         <!--- pipe control parameters -->
 			<param>
