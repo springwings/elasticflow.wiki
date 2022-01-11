@@ -1,13 +1,18 @@
 ```Xml
 <config>  
 <!--- pipe configure -->
-<dataflow alias="实例别名,多实例聚合查询"> 
+<dataflow alias="实例别名,多实例聚合查询">  
 		<TransParam>
                         <!--- pipe control parameters -->
 			<param>
 				<name>logLevel</name>
 				<value>0</value>
                                 <!--- 日志级别,默认0输出所有info日志,1输出统计类info日志 2 关闭 -->
+			</param>
+			<param>
+				<name>priority</name>
+				<value>9</value>
+                                <!--- 运行优先级，数字越高优先级越高，默认9，资源不足时优先级低的任务缩小管道大小，searcher对实例服务降级 -->
 			</param>
 			<param>
 				<name>fullCron</name>
@@ -28,11 +33,6 @@
 				<name>instanceName</name>
 				<value>实例名称（是真实实例名而非别名）</value>
                                 <!--- 默认按配置文件名建立对应实例，若指定可用于控制多管道数据写入同端，改变系统默认规则 -->
-			</param>
-                        <param>
-				<name>isMasterControl</name>
-				<value>true/false</value>
-                                <!--- 预留未使用 -->
 			</param>
 			<param>
 				<name>isMaster</name>
