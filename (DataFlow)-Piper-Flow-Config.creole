@@ -12,7 +12,7 @@
 			<param>
 				<name>priority</name>
 				<value>9</value>
-                                <!--- 运行优先级，数字越高优先级越高，默认9，资源不足时优先级低的任务缩小管道大小，searcher对实例服务降级 -->
+                                <!--- 运行优先级，数字越高优先级越高，默认9，资源不足时优先级低的任务自动不断缩小管道大小，searcher端自动对实例服务降级 -->
 			</param>
 			<param>
 				<name>fullCron</name>
@@ -43,7 +43,7 @@
 			<param>
 				<name>nextJob</name>
 				<value>自定义关联job(例：instance1,instance2)</value>
-                                <!--- master控制启动该job列表。 -->
+                                <!--- master控制启动该job列表，DAG通过该功能实现。 -->
 			</param>
                         <param>
 				<name>async</name>
