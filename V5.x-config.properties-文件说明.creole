@@ -42,6 +42,7 @@ use_zk=false/true(false将使用文件存储系统数据，存储使用的文件
 pool_size=10           //线程池大小
 write_batch=false/true      //支持批量处理
 run_environment=online/beta //当前环境标识
+is_debug=false //是否开启调试模式
 ```
 6 **Node Config** 
 ```xml
