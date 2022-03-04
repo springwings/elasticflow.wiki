@@ -39,6 +39,9 @@
 
 此外需要注意nodeid配置（分布式依赖该值），以及需要手动指定当前机器的IP地址
 
+启动顺序：master>slave...slave...
+停止顺序：slave>....>slave>master
+
 ----
  **4 打包 **
 ----
