@@ -31,10 +31,7 @@ http_reader_max_idle_time=20000
 ```
 4 **Instance Config Store position** 
 ```xml
-zkhost=test.host1.fn:2181,test.host2.fn:2181,test.host3.fn:2181
-zkConfigPath=/rivers/config
-zkConnectionTimeout=50000
-use_zk=false/true(false将使用文件存储系统数据，存储使用的文件系统必须分布式，如果非分布式文件系统EF只能使用单机模式)
+config_path=/work/EF/datas
 ```
 
 5 **Job Config** 
@@ -50,7 +47,7 @@ is_debug=false //是否开启调试模式
 service_level=1 
 
 monitor_ip=10.100.11.12,10.100.11.13(bakup模式时必须配置，设置监控的机器列表)
-restart_shell=restart.sh(重启程序脚本位置)
+restart_shell=/opt/EF/restart.sh(重启程序脚本位置)
 
 #set master host will enter the distribute mode
 node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
