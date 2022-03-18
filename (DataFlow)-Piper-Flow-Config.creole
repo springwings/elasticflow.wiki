@@ -53,7 +53,7 @@
 			<param>
 				<name>nextJob</name>
 				<value>自定义关联job(例：instance1,instance2)</value>
-                                <!--- master控制启动该job列表，DAG通过该功能实现。 -->
+                                <!--- 控制其运行后启动job列表，DAG通过该功能实现。 -->
 			</param>
                         <param>
 				<name>async</name>
