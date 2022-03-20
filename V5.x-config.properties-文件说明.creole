@@ -15,6 +15,7 @@ instance1:1,instance2:3,instance3,instance4,instance5:1,...
 pond=resource.xml
 instructions=instructions.xml
 send_mail=false  #Send error message
+send_api=http://12.11.11.11/notifyurl   #notify other system serious error
 ```
 
 3 **Http Search Service and Http Read Service** 
