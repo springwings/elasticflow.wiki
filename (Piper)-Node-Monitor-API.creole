@@ -10,11 +10,11 @@
 ---- 
 |名称|接口说明  | 参数说明 | 约束
 |getResource | 读取资源配置内容 | |  |
-|updateResource | 更新资源配置| content=datas |  |
-|addResource | 添加资源 socket | socket={json}|  |
-|removeResource  | remove resource socket | type=SQL&name=socketName| 删除将导致引用的实例被停止|
+|updateResource | 更新资源配置| {"content":""} |  |
+|addResource | 添加资源 socket | {"socket":{}} |  |
+|removeResource  | remove resource socket | {"name":"socketName"}| 删除将导致引用的实例被停止|
 |getNodeConfig  |读取节点配置文件|None | |
-|setNodeConfig  | 设置节点配置文件| content="" |   |
+|setNodeConfig  | 设置节点配置文件| {"content":""} |   |
 |getStatus  |get node environmental state. | None| |
 |startSearcherService  | open node searcher service | None| |
 |stopSearcherService  | stop node searcher service   | None| |
