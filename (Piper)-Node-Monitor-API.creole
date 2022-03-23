@@ -3,7 +3,11 @@
 ---- 
 [GET/POST],POST则使用json格式
 
-[http:]//xxxx:8617/efm.doaction?ac=action
+[http:]//xxxx:8617/efm.doaction?ac=action   (GET方式）
+[http:]//xxxx:8617/efm.doaction    (POST方式）
+{ 
+  "ac":"action" 
+}
 
 ----
 2 ** node manage** 
