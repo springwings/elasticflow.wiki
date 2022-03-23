@@ -9,19 +9,19 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|getResource | read resource xml content | |  |
-|updateResource | update resource file | content=datas |  |
-|addResource | add resource socket | socket={json}|  |
-|removeResource  | remove resource socket | type=SQL&name=socketName| Be care full,this will remove all relative instance|
-|getNodeConfig  | get node start run configure parameters.|None | |
-|setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set/remove |   |
+|getResource | 读取资源配置内容 | |  |
+|updateResource | 更新资源配置| content=datas |  |
+|addResource | 添加资源 socket | socket={json}|  |
+|removeResource  | remove resource socket | type=SQL&name=socketName| 删除将导致引用的实例被停止|
+|getNodeConfig  |读取节点配置文件|None | |
+|setNodeConfig  | 设置节点配置文件| content="" |   |
 |getStatus  |get node environmental state. | None| |
 |startSearcherService  | open node searcher service | None| |
 |stopSearcherService  | stop node searcher service   | None| |
 |startHttpReaderServiceService  |  start node http reader pipe service | None| |
 |stopHttpReaderServiceService  | stop node http reader pipe service  | None| |
 |restartNode  | restart node |None | |
-|loadHandler  |  Loading Java handler classes in real time |None | only support no dependency handler like org.elasticflow.writerUnit.handler | 
+|loadHandler  | 加载外部jar | |  | 
 ----
 ----
 3 ** instance manage  ** 
