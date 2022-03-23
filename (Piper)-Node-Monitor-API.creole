@@ -9,7 +9,7 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|getResource | 读取资源配置内容 | |  |
+|getResource | 读取资源配置内容 | None|  |
 |updateResource | 更新资源配置| {"content":""} |  |
 |addResource | 添加资源 socket | {"socket":{}} |  |
 |removeResource  | remove resource socket | {"name":"socketName"}| 删除将导致引用的实例被停止|
@@ -27,8 +27,8 @@
 3 ** instance manage  ** 
 ----  
 |名称|接口说明  | 参数说明 | 约束
-|getInstances |  get all instances info |  | |
-|getInstanceXml | 获取实例task.xml配置内容 |  | |
+|getInstances |  get all instances info | None | |
+|getInstanceXml | 获取实例task.xml配置内容 | None | |
 |updateInstanceXml | 更新实例task.xml配置 | {"instance":"xxx","content":""} | |
 |getInstanceSeqs  | get instance L1seqs | {"instance":"xxx"} | |
 |cloneInstance  |Clone the instance| {"instance":"test","new_instance_name":"test_new"}| |
