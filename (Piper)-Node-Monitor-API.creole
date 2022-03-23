@@ -9,7 +9,9 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|addResource | add resource socket | type=SQL/NOSQL/INSTRUCTION&socket={json}|  |
+|getResource | read resource xml content | |  |
+|updateResource | update resource file | content=datas |  |
+|addResource | add resource socket | socket={json}|  |
 |removeResource  | remove resource socket | type=SQL&name=socketName| Be care full,this will remove all relative instance|
 |getNodeConfig  | get node start run configure parameters.|None | |
 |setNodeConfig  | set node start configure parameters,will auto write into file.| k=instances&v=test:1&type=set/remove |   |
