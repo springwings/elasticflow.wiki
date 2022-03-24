@@ -43,8 +43,8 @@
 |reloadInstanceConfig  | reload instance config and rebuild instance task| {"instance":"xx","reset":"true/false"} | reset true will recreate the instance in java from instance configure.|
 |runNow  | Perform the instance task immediately  |{"instance":"xx","type":"full/increment"}| |
 |addInstance  | push instance to system |{"instance":"xxx:1"}| |
-|stopInstance  |  stop instance job | {"instance=xxx":"type":"full/increment"}| |
-|resumeInstance  |  resume instance job | {"instance=xxx":"type":"full/increment"}| |
+|stopInstance  |  stop instance job | {"instance":"xxx":"type":"full/increment"}| |
+|resumeInstance  |  resume instance job | {"instance":"xxx":"type":"full/increment"}| |
 |removeInstance  | remove instance stop relate jobs and save to configure file. | {"instance":"xxx"}| |
 |deleteInstanceData  |  delete Instance Data through alias or Instance data name | {"instance":"xxx"} | |
 |getInstanceInfo  |  get instance detail informations. | {"instance":"xxx"}| |
