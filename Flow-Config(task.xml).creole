@@ -165,7 +165,22 @@
 				<value>数据扫描辅助自定义类</value>
 				<!--- 需要自行更改reader端 -->
 			</param>
-			<fields>//read fields defined
+			<fields>//reader fields defined 
+<field 
+name="对应外部读取的字段域名称" 
+handler="进入管道前域处理器，可跨字段域处理(如：org.elasticflow.readerUnit.handler，可为空)" 
+router="true/false(是否为路由域，可为空)"  
+indexed="是否索引(true/false)" 
+stored="是否存储(true/false)" 
+indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
+separator="数据分隔符，可由字符串转数组（可为空）"
+analyzer="分析器（可为空）" 
+alias="存储名称，（不设置则默认为name值，可不配置，但不能空)"
+defaultvalue="域默认填充值"
+dsl="域额外扩展信息,用于配置字段，{json字符串}（可为空）"
+paramtype="写入目标端时的处理器(org.elasticflow.field.handler.LongRangeType)，目标端值处理，可不写" 
+customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
+/> 
 			</fields>
              </ReadParam> 
 
