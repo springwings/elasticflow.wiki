@@ -184,7 +184,7 @@ customParams="自定义json参数，用于对自定义plugin时配置参数等,�
 			</fields>
              </ReadParam> 
 
-             <ComputeParam>  
+             <ComputeParam>   
 			<param>
 				<name>api</name>
 				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
