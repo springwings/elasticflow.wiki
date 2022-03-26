@@ -169,12 +169,7 @@
 			</fields>
              </ReadParam> 
 
-             <ComputeParam> 
-                       <param>
-				<name>computeModel</name>
-				<value>[flow|batch]</value>
-				<!--- (flow模式将自动在建立一个reader指向writer同样位置，单条处理方式) -->
-			</param>
+             <ComputeParam>  
 			<param>
 				<name>api</name>
 				<value>http://121.111.111.11:80/predict,http://121.111.111.12:80/predict</value>
@@ -215,49 +210,29 @@
 				<name>scanField</name>
 				<value>update_time</value>
 				<!--- 增量控制字段，通常使用更新时间 -->
-			</param>
-			<!--- start 用于训练(train)模型时需要的配置项 -->
-		       <param>
-				<name>features</name>
-				<value>feature1,feature2</value>
-				<!--- 特征字段名使用”，“分隔 -->
-			</param>
-			<param>
-				<name>value</name>
-				<value>label</value>
-				<!--- 标签字段名使用”，“分隔 -->
-			</param>
-                        <param>
-				<name>algorithm</name>
-				<value>LogisticRegression</value>
-				<!--- 算法名称 -->
 			</param> 
-                        <param>
-				<name>learn_rate</name>
-				<value>0.5</value>
-				<!--- 学习率 -->
+			//定义模型处理方法			 
+			<param>
+				<name>pyPath</name>
+				<value>/work/nlp/predict.py</value>
+				<!--- 模型预测的python主入口文件地址 -->
 			</param> 
-			<param>
-				<name>threshold</name>
-				<value>0.001</value>
-				<!--- 收敛值 -->
-			</param>
-			//定义阶段处理方法
-			<param>
-				<name>preprocessing</name>
-				<value>预处理函数</value>
-			</param>
-			<param>
-				<name>postprocessing</name>
-				<value>后处理处理函数</value>
-			</param>
-			<!--- end 用于训练(train)模型时需要的配置项 -->
-			<param>
-				<name>stage</name>
-				<value>train/test/predict</value>
-				<!--- 定义使用模式 -->
-			</param> 
-			<fields>//comupte fields defined
+			<fields>//Compute fields defined
+<field 
+name="对应reader字段域名称" 
+handler="进入管道前域处理器，可跨字段域处理(如：org.elasticflow.computerUnit.handler，可为空)" 
+router="true/false(是否为路由域，可为空)"  
+indexed="是否索引(true/false)" 
+stored="是否存储(true/false)" 
+indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
+separator="数据分隔符，可由字符串转数组（可为空）"
+analyzer="分析器（可为空）" 
+alias="存储名称，（不设置则默认为name值，可不配置，但不能空)"
+defaultvalue="域默认填充值"
+dsl="域额外扩展信息,用于配置字段，{json字符串}（可为空）"
+paramtype="写入目标端时的处理器(org.elasticflow.field.handler.LongRangeType)，目标端值处理，可不写" 
+customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
+/> 
 			</fields>
 </ComputeParam> 
 
@@ -295,7 +270,7 @@ MERGE (n)-[r:#{predicate}]->(m)
    </param>
   <fields>//write fields defined
    <field 
-name="对应reader字段域名称" 
+name="对应reader或computer字段域名称" 
 handler="进入管道前域处理器，可跨字段域处理(如：org.elasticflow.writerUnit.handler，可为空)" 
 router="true/false(是否为路由域，可为空)"  
 indexed="是否索引(true/false)" 
@@ -305,9 +280,10 @@ separator="数据分隔符，可由字符串转数组（可为空）"
 analyzer="分析器（可为空）" 
 alias="存储名称，（不设置则默认为name值，可不配置，但不能空)"
 defaultvalue="域默认填充值"
+customParams="自定义json参数，可用于扩展plugin的参数配置,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
 dsl="域额外扩展信息，{json字符串},例如{'dims':'100'}（可为空）"
-customParams="用户自定义json参数，可用于扩展plugin,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
-paramtype="写入目标端时的处理器(org.elasticflow.field.handler.LongRangeType)，searcher、writer端都可使用,默认java.lang.String处理，可不写" /> 
+paramtype="写入目标端时的处理器(org.elasticflow.field.handler.LongRangeType)，默认java.lang.String处理，可不写" /> 
+
    <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="" alias="geo" paramtype="java.lang.String" separator="," />
    <field name="update_time" indexed="true" stored="false" indextype="long" alias="update_time" paramtype="org.elasticflow.field.handler.LongRangeType" /> 
    <field>
