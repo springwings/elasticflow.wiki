@@ -229,8 +229,8 @@ customParams="自定义json参数，用于对自定义plugin时配置参数等,�
 			//定义模型处理方法			 
 			<param>
 				<name>pyPath</name>
-				<value>/work/nlp/predict.py</value>
-				<!--- 模型预测的python主入口文件地址 -->
+				<value>/work/nlp</value>
+				<!--- 模型预测的python主入口文件夹地址 -->
 			</param> 
 			<fields>//Compute fields defined
 <field 
