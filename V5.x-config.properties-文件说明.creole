@@ -16,7 +16,7 @@ pond=resource.xml
 instructions=instructions.xml
 send_mail=false  #Send error message
 #notify other system serious error  
-#[POST/JSON] expamle {"subject":"test","content":"error info","ip":"11.11.11.11","instance":"test","type":"error type"}
+#[POST/JSON] example {"subject":"test","content":"error info","ip":"11.11.11.11","instance":"test","type":"error type"}
 send_api=http://12.11.11.11/notifyurl   
 ```
 
