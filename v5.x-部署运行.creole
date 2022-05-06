@@ -1,22 +1,20 @@
  ** 1 ElasticFlow 部署**
 ----
 
-1 安装部署zookeeper，并创建“/rivers”目录(可选，如果不使用zookeeper，使用文件系统同步配置，将配置use_zk=false)
+1 git clone https://github.com/springwings/elasticflow.git。
 
-2 clone https://github.com/springwings/elasticflow.git。
+2 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/...，然后配置好resource.xml(数据源连接信息) 
 
-3 解压InstanceTemplate.zip，然后配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
-  【可选，把所有文件上传到zookeeper的“/rivers”目录下】
-(如果使用river manager项目可以省略该步骤)
+3 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
+如配置需要启动的实例，则"instances=test:1"  
 
-4 解压config_example，修改config.properties文件zkhost参数为zookeepr服务器地址，
-配置需要启动instances，如test实例则"instances=test:1"  
+4 运行 "sh start.sh" 
 
-5 运行 "sh start.sh" 
+注意：start.sh脚本中的-Dconfig参数为config文件夹的地址如"/opt/EF/config",windows系统配置"-Dconfig=file:/D:/_data/config"
+此外还需要配置：
+-Dnodeid=1 #节点id全局唯一
+-Dplugin=/opt/plugin  #插件目录地址
 
-注意：start.sh脚本中的-Dconfig参数为config_example的地址"file:/opt/config_example",windows系统配置"-Dconfig=file:/D:/_data/config"
--Dnodeid=1 节点id全局唯一
--Dplugin=/opt/plugin  插件目录地址
 ----
  **2 安装注意 **
 ----
@@ -27,6 +25,7 @@
 8617 系统管理端口  （该端口不可配置）
 
 8618-8619 系统集群通信,数据同步使用端口 （该端口不可配置）
+
 
 ----
  **3 分布式部署 **
@@ -41,9 +40,10 @@
 
 分布式运行；
 启动顺序：master>slave...slave...
-停止顺序：slave>....>slave>master
+停止顺序：master
 
 ----
- **4 打包 **
+ **4 MVN打包 **
 ----
+
 assembly:assembly =》jar
