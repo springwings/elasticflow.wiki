@@ -13,7 +13,8 @@ send_mail=false  #Send error message
 #notify other system serious error  
 # [POST/JSON] example 
 # {"subject":"test","content":"error info","ip":"11.11.11.11","instance":"test","type":"error type"}
-send_api=http://12.11.11.11/notifyurl   
+send_api=http://12.11.11.11/notifyurl  
+is_debug=false //是否开启调试模式
 ```
 |配置字段|作用         |示例   |
 |instances|配置结点管理的实例,如果分布式配置在master节点上由其分发|instance1,instance2|
@@ -40,23 +41,22 @@ config_path=/work/EF/datas
 
 5 **Job Config** 
 ```xml
-pool_size=10           //线程池大小
+resource_pool_size=10         //连接资源池小
+sys_threadpool_size = 300     //系统全局线程池大小
 write_batch=false/true      //支持批量处理
 run_environment=online/beta //当前环境标识
-is_debug=false //是否开启调试模式
 ```
 6 **Node Config** 
 ```xml
-#1 searcher service + 2 writer service + 4 http reader service + 8 instruction service
-service_level=1 
-
+#1 searcher service  2 writer service 4 http reader service 8 instruction service
+service_level=11
 monitor_ip=10.100.11.12,10.100.11.13(bakup模式时必须配置，设置监控的机器列表)
-restart_shell=/opt/EF/restart.sh(重启程序脚本位置)
-
-#set master host will enter the distribute mode
+ 
 node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
 node_ip=192.168.1.3      //节点ip
 master_host=192.168.1.2    //主节点ip
-distribute_run=false
+distribute_run=true/false   //distribute_run=true，必须配置master_host
 min_nodes=1    //分布式运行时，最少的slave节点，当节点宕机到少于最小节点需求时剩余slave将都被强制关闭
+
+restart_shell=/opt/EF/restart.sh(重启程序脚本位置)
 ```
