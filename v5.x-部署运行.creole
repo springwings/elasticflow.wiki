@@ -3,7 +3,7 @@
 
 1 git clone https://github.com/springwings/elasticflow.git。
 
-2 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/...，然后配置好resource.xml(数据源连接信息) 
+2 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/datas，然后配置好resource.xml(数据源连接信息) 
 
 3 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
 如配置需要启动的实例，则"instances=test:1"  
