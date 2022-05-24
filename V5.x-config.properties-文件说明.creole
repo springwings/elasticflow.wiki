@@ -15,6 +15,7 @@ send_mail=false  #Send error message
 # {"subject":"test","content":"error info","ip":"11.11.11.11","instance":"test","type":"error type"}
 send_api=http://12.11.11.11/notifyurl  
 is_debug=false //是否开启调试模式
+language=zh    //系统提示信息等使用语言，zh中文，en英文
 ```
 |配置字段|作用         |示例   |
 |instances|配置结点管理的实例,如果分布式配置在master节点上由其分发|instance1,instance2|
