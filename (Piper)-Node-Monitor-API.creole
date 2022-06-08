@@ -41,7 +41,7 @@
 |cloneInstance  |Clone the instance| {"instance":"test","new_instance_name":"test_new"}| |
 |resetInstanceState  | reset Instance full+increment running state  |  {"instance":"xxx"} | |
 |resetBreaker  | reset Instance Breaker state  |  {"instance":"xxx"} | |
-|reloadInstanceConfig  | reload instance config and rebuild instance task| {"instance":"xx","reset":"true/false"} | reset true will recreate the instance in java from instance configure.|
+|reloadInstance  | reload instance config and rebuild instance task| {"instance":"xx","reset":"true/false"} | reset true will recreate the instance in java from instance configure.|
 |runNow  | Perform the instance task immediately  |{"instance":"xx","type":"full/increment"}| |
 |addInstance  | push instance to system |{"instance":"xxx","level":"task level","content":"task.xml base64 content"}| |
 |addInstanceToSystem  | push instance setting to system |{"instance":"xxx","level":"task level"}| |
