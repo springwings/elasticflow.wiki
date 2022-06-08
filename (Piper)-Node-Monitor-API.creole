@@ -33,22 +33,22 @@
 ----
 3 ** instance manage  ** 
 ----  
-|名称|接口说明  | 参数说明 | 约束| 返回结果说明
-|getInstances |  get all instances info | None | | |
-|getInstanceXml | 获取实例task.xml配置内容 | {"instance":"xxx"} | | |
-|updateInstanceXml | 更新实例task.xml配置 | {"instance":"xxx","content":""} | | |
-|getInstanceSeqs  | get instance L1seqs | {"instance":"xxx"} | | |
-|cloneInstance  |Clone the instance| {"instance":"test","new_instance_name":"test_new"}| | |
-|resetInstanceState  | reset Instance full+increment running state  |  {"instance":"xxx"} | | |
-|resetBreaker  | reset Instance Breaker state  |  {"instance":"xxx"} | | |
+|名称|接口说明  | 参数说明 | 返回结果说明
+|getInstances |  get all instances info | None | |
+|getInstanceXml | 获取实例task.xml配置内容 | {"instance":"xxx"} | |
+|updateInstanceXml | 更新实例task.xml配置 | {"instance":"xxx","content":""} | |
+|getInstanceSeqs  | get instance L1seqs | {"instance":"xxx"} | |
+|cloneInstance  |Clone the instance| {"instance":"test","new_instance_name":"test_new"}| |
+|resetInstanceState  | reset Instance full+increment running state  |  {"instance":"xxx"} | |
+|resetBreaker  | reset Instance Breaker state  |  {"instance":"xxx"} | |
 |reloadInstanceConfig  | reload instance config and rebuild instance task| {"instance":"xx","reset":"true/false"} | reset true will recreate the instance in java from instance configure.|
-|runNow  | Perform the instance task immediately  |{"instance":"xx","type":"full/increment"}| | |
-|addInstance  | push instance to system |{"instance":"xxx","level":"task level","content":"task.xml base64 content"}| | |
-|addInstanceToSystem  | push instance setting to system |{"instance":"xxx","level":"task level"}| | |
-|stopInstance  |  stop instance job | {"instance":"xxx":"type":"full/increment"}| | |
-|resumeInstance  |  resume instance job | {"instance":"xxx":"type":"full/increment"}| | |
-|removeInstance  | remove instance stop relate jobs and save to configure file. | {"instance":"xxx"}| | |
-|deleteInstanceData  |  delete Instance Data through alias or Instance data name | {"instance":"xxx"} | | |
-|getInstanceInfo  |  get instance detail informations. | {"instance":"xxx"}| |  |
-|runCode  |  run ElasticFlow CPU instruction program. | {"script":"script content"}| | |
-|setInstancePipeConfig| Modify task configure | {"instance":"xxx","param.name":"TransParam.multiThread","param.value":false} | | |
+|runNow  | Perform the instance task immediately  |{"instance":"xx","type":"full/increment"}| |
+|addInstance  | push instance to system |{"instance":"xxx","level":"task level","content":"task.xml base64 content"}| |
+|addInstanceToSystem  | push instance setting to system |{"instance":"xxx","level":"task level"}| |
+|stopInstance  |  stop instance job | {"instance":"xxx":"type":"full/increment"}| |
+|resumeInstance  |  resume instance job | {"instance":"xxx":"type":"full/increment"}| |
+|removeInstance  | remove instance stop relate jobs and save to configure file. | {"instance":"xxx"}| | 
+|deleteInstanceData  |  delete Instance Data through alias or Instance data name | {"instance":"xxx"} | | 
+|getInstanceInfo  |  get instance detail informations. | {"instance":"xxx"}| |  
+|runCode  |  run ElasticFlow CPU instruction program. | {"script":"script content"}| | 
+|setInstancePipeConfig| Modify task configure | {"instance":"xxx","param.name":"TransParam.multiThread","param.value":false} | | 
