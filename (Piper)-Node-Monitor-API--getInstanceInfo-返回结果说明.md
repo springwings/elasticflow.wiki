@@ -19,7 +19,8 @@
 					failProcess: 0,      //历史总共处理失败数据量统计
 					totalProcess: 729,  //历史总共处理数据量统计
 					flowStartTime: 1652842876, //流任务开始时间
-					blockTime: 0,  //流任务被阻塞次数
+					blockTime: 0,  //流批次计算累计阻塞次数
+					realBlockTime: 0,  //流批次计算实时阻塞次数
 					avgload: -1  //实时负载统计
 				}
 			},
@@ -62,7 +63,8 @@
 					failProcess: 0,
 					totalProcess: 729,
 					flowStartTime: 1652842876,
-					blockTime: 0,
+					blockTime: 0,  //流批次计算累计阻塞次数
+					realBlockTime: 0,  //流批次计算实时阻塞次数
 					avgload: -1
 				},
 				pool_status: {: "Active Connections:1,Free Connections:0,Max Connection:5"
@@ -78,7 +80,8 @@
 					failProcess: 0,
 					totalProcess: 4,
 					flowStartTime: 1652842876,
-					blockTime: 0,
+					blockTime: 0,  //流批次计算累计阻塞次数
+					realBlockTime: 0,  //流批次计算实时阻塞次数
 					avgload: -1
 				},
 				pool_status: {: "Active Connections:1,Free Connections:0,Max Connection:5"
