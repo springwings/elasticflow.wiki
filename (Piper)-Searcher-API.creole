@@ -1,13 +1,16 @@
-----
-1 ** Searcher API Base Url ** 
----- 
-[http:]//xxxx:8080/alias
-
-
+**Searcher Document**
 
 ----
-2 ** 查询通用字段** 
----- 
+1 ** Searcher API ** 
+
+**Base Url**  :   [http:]//ip:8080/instance_alias
+
+**Example**   :   http://127.0.0.1:8080/order_detail?id=5369313
+
+**Method**     :  GET/POST(json)
+
+----
+2 ** 查询通用字段**  
 |参数字段|	作用|	示例|	约束|
 |fl	|需要返回的字段|	id,name|	store=true字段|
 |count	|返回条数|	默认1|	1<=count<=2000|
@@ -19,8 +22,8 @@
 
 
 ----
-3 ** 索引内容字段查询  ** 
-----  
+3 ** 索引内容字段查询  **  
+
 |示例	|作用	|约束|
 |field=value	|完全匹配检索|	字段index需要为true|
 |field=v1_v2	|范围查询，表示查询field值为| 大于v1 小于v2，默认是包含上下界，如需调整需要在xml配置文件配置	字段必须存储数值且index需要为true|
@@ -32,7 +35,7 @@
 
 ----
 4 ** 特殊自定义条件查询** 
----- 
+
 |参数字段|	作用	|示例	|约束|
 |search_dsl|	自定义查询语句|	search_dsl=(field:value OR field2:value2)|	原生lucene语法格式，仅支持solr,es数据源|
  
@@ -46,14 +49,14 @@
 
 ----
 6 ** 查询中的特种参数** 
----- 
+
 |参数字段|	作用|	示例|
 |request_handler	|查询处理器参数	|request_handler=/select|
 
 
 ----
 7 ** 查询例子** 
-----  
+
 |存储类型|	查询示例|	解释  |
 |Vearch	|   ip:8080/face_vearch?id=7ef3d1feeb2d11edaf000242ac110003&__storeid=1683216000&showquery=true	| __storeid为按时间序列生成的表的后缀ID  |
 
