@@ -1,7 +1,9 @@
 ----
-1 ** Searcher API Url ** 
+1 ** Searcher API Base Url ** 
 ---- 
 [http:]//xxxx:8080/alias
+
+
 
 ----
 2 ** 查询通用字段** 
@@ -13,6 +15,9 @@
 |sort	|排序|	sort=field_asc 或者 sort=field_desc，多值sort=field1_desc,field2_desc 	|若是地理查询按距离排序取第一个点的距离来排序|
 |showquery	|调试模式，进行分数和语句解释|	true/false	|None|
 |__stats	|返回实例（集群）状态|	true/false	|None|
+
+
+
 ----
 3 ** 索引内容字段查询  ** 
 ----  
@@ -23,6 +28,8 @@
 
 ** 注：以下所有参数属特殊定义，不是所有数据源都支持需要自行开发对应流控制实现部署到searcher.flow包下** 
  
+
+
 ----
 4 ** 特殊自定义条件查询** 
 ---- 
@@ -36,14 +43,18 @@
 |facet	|聚合参数，函数:返回名称:字段名	|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1，可自定义传入如，topHits:0:(DEF(sort=id;size=1;...))|
 |facet_ext|	聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|	facet_ext=size:10,order:field desc|
  
+
 ----
 6 ** 查询中的特种参数** 
 ---- 
 |参数字段|	作用|	示例|
 |request_handler	|查询处理器参数	|request_handler=/select|
 
+
 ----
-6 ** 查询例子** 
+7 ** 查询例子** 
 ----  
-|存储类型|	查询示例|  解释|
-Vearch | //ip:8080/face_vearch?id=7ef3d1feeb2d11edaf000242ac110003&__storeid=1683216000&showquery=true | __storeid为按时间序列生成的表的后缀ID |
+|存储类型|	查询示例|	解释  |
+|Vearch	|   ip:8080/face_vearch?id=7ef3d1feeb2d11edaf000242ac110003&__storeid=1683216000&showquery=true	| __storeid为按时间序列生成的表的后缀ID  |
+
+ 
