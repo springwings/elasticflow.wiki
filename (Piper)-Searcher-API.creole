@@ -7,7 +7,7 @@
 
 **Example**   :   http://127.0.0.1:8080/order_detail?id=5369313
 
-**Method**     :  GET/POST(json)
+**Method**     :  GET/POST(Application/json)
 
 ----
 2 ** 查询通用字段**  
