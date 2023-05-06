@@ -2,7 +2,7 @@
 <config>  
 <!--- pipe configure -->
 <dataflow alias="test(实例别名,系统默认使用文件夹名，此处可改变规则)">  
-		<TransParam>
+	<TransParam>
                         <!--- pipe control parameters -->
 			<param>
 				<name>logLevel</name>
@@ -124,7 +124,7 @@
 			</param>  
 		</TransParam>
 
-                <ReadParam>   
+                <ReaderParam>   
                         <param>
 				<name>keyField</name>
 				<value>id</value>
@@ -181,9 +181,9 @@ paramtype="字跨段域处理器(org.elasticflow.field.handler.LongRangeType)，
 customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
 /> 
 			</fields>
-             </ReadParam> 
+             </ReaderParam> 
 
-             <ComputeParam>   
+             <ComputerParam>   
 			<param>
 				<name>computeMode</name>
 				<value>blank/rest/model</value>
@@ -252,9 +252,9 @@ paramtype="字段域处理器(org.elasticflow.field.handler.LongRangeType)，目
 customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
 /> 
 			</fields>
-</ComputeParam> 
+</ComputerParam> 
 
-<WriteParam>
+<WriterParam>
    <param>
 	<name>writeKey</name>
 	<value>依赖键</value>
@@ -311,10 +311,10 @@ paramtype="字段域处理器(org.elasticflow.field.handler.LongRangeType)，默
     ...
    </field>
   </fields>
-</WriteParam>
+</WriterParam>
 
 
-<SearchParam> 
+<SearcherParam> 
 //定义搜索参数及默认值 
 <param> 
 <name>定义查询字段</name>
@@ -324,10 +324,9 @@ paramtype="字段域处理器(org.elasticflow.field.handler.LongRangeType)，默
 <fields>(存储字段）paramname_1,...,paramname_n</fields> 
 </param>
 	
-<param>
-...
-</param>
-</SearchParam>
+</SearcherParam>
+
 </dataflow>   
+
 </config> 
 ```
