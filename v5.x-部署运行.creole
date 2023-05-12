@@ -3,6 +3,9 @@
 
 1 git clone https://github.com/springwings/elasticflow.git。
 
+2 创建目录/opt/EF,下载elasticflow.jar到该目录下，同时复制restart.sh start.sh stop.sh 三个文件到该目录下
+
+
 2 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/datas，然后配置好resource.xml(数据源连接信息) 
 
 3 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
