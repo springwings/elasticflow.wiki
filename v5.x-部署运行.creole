@@ -1,17 +1,18 @@
  ** 1 ElasticFlow 部署**
 ----
 
-1 git clone https://github.com/springwings/elasticflow.git。
+1 git clone https://github.com/springwings/elasticflow.git ，通过maven仓库(https://s01.oss.sonatype.org/#nexus-search;quick~elasticflow) 下载jar包，或者自行打包；
 
-2 创建目录/opt/EF,下载elasticflow.jar到该目录下，同时复制restart.sh start.sh stop.sh 三个文件到该目录下
+2 创建目录/opt/EF,下载elasticflow.jar到该目录下，同时复制restart.sh start.sh stop.sh 三个文件到该目录下；
 
+{{https://raw.githubusercontent.com/springwings/elasticflow/master/images/project.png|project}}
 
-2 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/datas，然后配置好resource.xml(数据源连接信息) 
+3 拷贝example/InstanceTemplate/*文件夹中的内容到服务器数据目录上如/opt/EF/datas，然后配置好resource.xml(数据源连接信息) ；
 
-3 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
-如配置需要启动的实例，则"instances=test:1"  
+4 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
+如配置需要启动的实例，则"instances=test:1"  ；
 
-4 运行 "sh start.sh" 
+5 运行 "sh start.sh" 。
 
 注意：start.sh脚本中的-Dconfig参数为config文件夹的地址如"/opt/EF/config",windows系统配置"-Dconfig=file:/D:/_data/config"
 此外还需要配置：
