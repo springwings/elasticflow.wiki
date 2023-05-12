@@ -57,7 +57,9 @@
 ----
 7 ** 查询例子** 
 
-|存储类型|	查询示例|	解释  |
-|Vearch	|   ip:8080/face_vearch?id=7ef3d1feeb2d11edaf000242ac110003&__storeid=1683216000&showquery=true	| __storeid为按时间序列生成的表的后缀ID  |
+|存储类型|查询方法|	查询示例|	解释  |
+|Vearch	| GET | ip:8080/face_vearch?id=7ef3d1feeb2d11edaf000242ac110003&__storeid=1683216000&showquery=true	| __storeid为按时间序列生成的表的后缀ID  |
+|Vearch	| POST(Content-Type: application/json)  |   ip:8080/face_vearch	|  {"__storeid":"1683216000","features":[0.1,0.321,...,]} |
+
 
  
