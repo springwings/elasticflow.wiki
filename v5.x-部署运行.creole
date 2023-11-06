@@ -15,6 +15,7 @@
 5 启动 "sh start.sh" 。
 
 6 停止 "sh stop.sh"  。
+
 注意：start.sh脚本中的-Dconfig参数为config文件夹的地址如"/opt/EF/config",windows系统配置"-Dconfig=file:/D:/_data/config"
 此外还需要配置：
 -Dnodeid=1 #节点id全局唯一
