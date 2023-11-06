@@ -12,8 +12,9 @@
 4 拷贝example/config 文件夹到服务器数据目录上如/opt/EF/，修改config.properties文件中的相应配置，
 如配置需要启动的实例，则"instances=test:1"  ；
 
-5 运行 "sh start.sh" 。
+5 启动 "sh start.sh" 。
 
+6 停止 "sh stop.sh"  。
 注意：start.sh脚本中的-Dconfig参数为config文件夹的地址如"/opt/EF/config",windows系统配置"-Dconfig=file:/D:/_data/config"
 此外还需要配置：
 -Dnodeid=1 #节点id全局唯一
