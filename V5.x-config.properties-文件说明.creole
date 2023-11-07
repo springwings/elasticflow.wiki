@@ -38,19 +38,15 @@ http_reader_port=8081
 http_reader_confident_port=8898
 http_reader_max_idle_time=20000
 ```
-4 **Instance Config Store position** 
-```xml
-config_path=/work/EF/datas
-```
 
-5 **Job Config** 
+4 **Job Config** 
 ```xml
 resource_pool_size=10         //连接资源池小
 sys_threadpool_size = 300     //系统全局线程池大小
 write_batch=false/true      //支持批量处理
 run_environment=online/beta //当前环境标识
 ```
-6 **Node Config** 
+5 **Node Config** 
 ```xml
 #1 searcher service  2 writer service 4 http reader service 8 instruction service
 service_level=11
@@ -58,9 +54,9 @@ monitor_ip=10.100.11.12 (bakup模式时必须配置，设置监控的master节�
  
 node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
 node_ip=192.168.1.3      //节点ip
+proxy_ip=192.168.1.3     //代理ip，主要是跨域问题
 master_host=192.168.1.2    //主节点ip
 distribute_run=true/false   //distribute_run=true，必须配置master_host
 min_nodes=1    //分布式运行时，最少的slave节点，当节点宕机到少于最小节点需求时剩余slave将都被强制关闭
-
-restart_shell=/opt/EF/restart.sh(重启程序脚本位置)
+ 
 ```
