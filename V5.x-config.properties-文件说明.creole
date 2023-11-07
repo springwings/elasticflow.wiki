@@ -1,9 +1,9 @@
 
 1 **instances Config** 
 ```xml
-#:Blank(0),Trans(1),WithCompute(2)
+#  :Blank(0),Trans(1),WithCompute(2)
 instance1:1,instance2:3,instance3,instance4,instance5:1,...
-#instance:nodeId,Manually specify the task run node
+#  instance:nodeId,Manually specify the task run node
 instances_location=instance1:1,instance2:1,...
 instance_statistics_keep_period=7
 ```
