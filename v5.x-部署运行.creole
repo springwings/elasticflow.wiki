@@ -15,8 +15,13 @@
 
 6 停止 "sh stop.sh"  。
 
-注意：start.sh脚本中的-Dconfig参数为config文件夹的地址如"/opt/EF";   
--Dnodeid=1 #节点id全局唯一  
+注意：
+start.sh脚本中
+
+-Dconfig参数为config文件夹的地址如"/opt/EF";  
+ 
+-Dnodeid=1 #节点id全局唯一
+  
 -Dplugin=/opt/plugin  #插件目录地址
 
 ----
