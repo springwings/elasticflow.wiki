@@ -18,7 +18,7 @@
 注意：
 start.sh脚本中
 
--Dconfig参数为config文件夹的地址如"/opt/EF";  
+-Dconfig参数为整体运行信息的文件夹地址如"/opt/EF";  
  
 -Dnodeid=1 #节点id全局唯一
   
