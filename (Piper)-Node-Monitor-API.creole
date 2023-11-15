@@ -16,10 +16,6 @@
 2 ** node manage** 
 ---- 
 |名称|接口说明  | 参数说明 | 约束
-|getResource | 读取资源配置内容 | None|  |
-|updateResource | 更新资源配置| {"content":""} |  |
-|addResource | 添加资源 socket | {"socket":{}} |  |
-|removeResource  | remove resource socket | {"name":"socketName"}| 删除将导致引用的实例被停止|
 |getNodeConfig  |读取节点配置文件|None | |
 |setNodeConfig  | 设置节点配置文件| {"content":""} |   |
 |getStatus  |get node environmental state. | None| |
@@ -50,5 +46,14 @@
 |removeInstance  | remove instance stop relate jobs and save to configure file. | {"instance":"xxx"}| | 
 |deleteInstanceData  |  delete Instance Data through alias or Instance data name | {"instance":"xxx"} | | 
 |getInstanceInfo  |  get instance detail informations. | {"instance":"xxx"}| |  
-|runCode  |  run ElasticFlow CPU instruction program. | {"script":"script content"}| | 
 |setInstancePipeConfig| Modify task configure | {"instance":"xxx","param.name":"TransParam.multiThread","param.value":false} | | 
+
+----
+3 ** other manage  ** 
+----  
+|名称|接口说明  | 参数说明 | 约束
+|getResource | 读取资源配置内容 | None|  |
+|updateResource | 更新资源配置| {"content":""} |  |
+|addResource | 添加资源 socket | {"socket":{}} |  |
+|removeResource  | remove resource socket | {"name":"socketName"}| 删除将导致引用的实例被停止|
+|runCode  |  run ElasticFlow CPU instruction program. | {"script":"script content"}| | 
