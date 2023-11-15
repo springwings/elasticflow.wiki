@@ -3,9 +3,9 @@
 ---- 
 * [GET/POST],POST则使用json格式
 
-* [http:]//xxxx:8617/efm.doaction?ac=action   (GET方式）
+* [http:]//xxxx:8617/efm.doaction?ac=action   (GET）
 
-* [http:]//xxxx:8617/efm.doaction    (POST方式）
+* [http:]//xxxx:8617/efm.doaction    (POST application/json）
 
 { 
   "ac":"action" 
