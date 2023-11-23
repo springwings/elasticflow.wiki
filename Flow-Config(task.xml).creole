@@ -1,7 +1,7 @@
 ```Xml
 <config>  
 <!--- pipe configure -->
-<dataflow alias="test(实例别名,系统默认使用文件夹名，此处可改变规则)">  
+<dataflow alias="test(实例别名。注：系统默认使用文件夹名)">  
 	<TransParam>
                         <!--- pipe control parameters -->
 			<param>
