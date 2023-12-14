@@ -77,8 +77,8 @@
 			</param>
 			<param>
 				<name>customReader</name>
-				<value>org.elasticflow.reader.handler.example</value>
-				<!--- 自定义readFrom数据读取处理器 -->
+				<value>org.elasticflow.reader.flow.example</value>
+				<!--- 自定义reader读取处理器，可定义plugin方式载入 -->
 			</param> 
 
                        <!--- pipe end parameters -->
@@ -102,7 +102,8 @@
 			</param>
                        <param>
 				<name>customWriter</name>
-				<value>自定义writeTo数据写入处理器</value>
+                                <value>org.elasticflow.writer.flow.example</value>
+				<!--- 自定义Writer数据写入处理器，可定义plugin方式载入 --> 
 			</param>
                         <param>
                              <name>multiThread</name>
@@ -120,7 +121,8 @@
 			</param>
                         <param>
 				<name>customSearcher</name>
-				<value>自定义searcher数据处理器</value>
+                                <value>org.elasticflow.searcher.flow.example</value>
+				<!--- 自定义searcher数据搜索器，可定义plugin方式载入 -->
 			</param>  
 		</TransParam>
 
