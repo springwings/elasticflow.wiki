@@ -1,8 +1,9 @@
 
 1 **instances Config** 
 ```xml
-#  :Blank(0),Trans(1),WithCompute(2)
+#prefix value :Blank(0),Trans(1),Computer(2);example test:3 open reader writer and computer
 instance1:1,instance2:3,instance3,instance4,instance5:1,...
+
 #  instance:nodeId,Manually specify the task run node
 instances_location=instance1:1,instance2:1,...
 #  Saving Statistical Information in the Heavenly Book
