@@ -53,7 +53,7 @@
 ----  
 |名称|接口说明  | 参数说明 | 约束
 |getResourcexml | 读取资源配置xml文件内容 | None|  |
-|getResource | 读取资源内容以及状态 | None|  |
+|getResources | 读取资源以及状态 | None|  |
 |updateResource | 更新资源配置| {"content":""} |  |
 |addResource | 添加资源 socket | {"socket":{}} |  |
 |removeResource  | remove resource socket | {"name":"socketName"}| 删除将导致引用的实例被停止|
