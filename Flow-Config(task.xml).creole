@@ -10,6 +10,11 @@
                                 <!--- 日志级别,默认0输出所有info日志,1输出统计类info日志 2 关闭 -->
 			</param>
 			<param>
+				<name>remark</name>
+				<value>实现特征提取</value>
+				<!--- 备注说明 -->
+			</param> 
+			<param>
 				<name>failFreq</name>
 				<value>5</value>
                                 <!--- 实例最大运行异常频率（每秒异常次数），超过该频率将断开管道 -->
