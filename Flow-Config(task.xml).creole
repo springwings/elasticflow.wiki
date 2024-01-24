@@ -17,7 +17,7 @@
 			<param>
 				<name>failFreq</name>
 				<value>5</value>
-                                <!--- 实例最大运行异常频率（每秒异常次数），超过该频率将断开管道 -->
+                                <!--- 实例最大运行异常频率（每秒异常次数），超过该频率将断开管道，如果错误频繁不想断开增大该值 -->
 			</param>
 			<param>
 				<name>maxFailTime</name>
