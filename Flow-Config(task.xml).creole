@@ -170,8 +170,8 @@
 			</param>
 			<param>
 				<name>handler</name>
-				<value>数据扫描辅助自定义类</value>
-				<!--- 需要自行更改reader端 -->
+				<value>数据读取用户自定义插件类</value>
+				<dsl><!--- json格式自定义插件参数 --></dsl> 
 			</param>
 			<fields>//reader fields defined 
 <field 
@@ -224,6 +224,11 @@ customParams="自定义json参数，用于对自定义plugin时配置参数等,�
 				<!--- type list表示内部数据是数组需要拆分形成多条记录-->
 			</param>
 			<param>
+				<name>handler</name>
+				<value>数据写入用户自定义插件类</value>
+				<dsl><!--- json格式自定义插件参数 --></dsl> 
+			</param>
+			<param>
 				<name>customParams</name>
 				<value>{json}</value>
 				<!--- 用户自定义json参数，可用于扩展plugin -->
@@ -245,20 +250,20 @@ customParams="自定义json参数，用于对自定义plugin时配置参数等,�
 				<!--- 模型预测的python主入口文件夹地址 -->
 			</param> 
 			<fields>//Compute fields defined
-<field 
-name="对应reader字段域名称" 
-handler="跨字跨段域处理器，可跨字段域处理(如：org.elasticflow.flow.unit.handler.ToTimestamp，可为空)" 
-router="true/false(是否为路由域，可为空)"  
-indexed="是否索引(true/false)" 
-stored="是否存储(true/false)" 
-indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
-separator="数据分隔符，可由字符串转数组（可为空）"
-analyzer="分析器（可为空）" 
-defaultvalue="域默认填充值"
-dsl="域额外扩展信息,用于配置字段，{json字符串}（可为空）"
-paramtype="字段域处理器(org.elasticflow.field.handler.LongRangeType)，目标端值处理，可不写" 
-customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
-/> 
+				<field 
+				     name="对应reader字段域名称" 
+				     handler="跨字跨段域处理器，可跨字段域处理(如：org.elasticflow.flow.unit.handler.ToTimestamp，可为空)" 
+				     router="true/false(是否为路由域，可为空)"  
+				     indexed="是否索引(true/false)" 
+				     stored="是否存储(true/false)" 
+				     indextype="数据类型(根据写入位置自由定义，可以支持按值条件运行，写法参考neo4j流实现部分)" 
+				     separator="数据分隔符，可由字符串转数组（可为空）"
+				     analyzer="分析器（可为空）" 
+				     defaultvalue="域默认填充值"
+				     dsl="域额外扩展信息,用于配置字段，{json字符串}（可为空）"
+				     paramtype="字段域处理器(org.elasticflow.field.handler.LongRangeType)，目标端值处理，可不写" 
+				     customParams="自定义json参数，用于对自定义plugin时配置参数等,例如{'baseurl':'http://xxx.xxx.xx'}（可为空）"
+				/> 
 			</fields>
 </ComputerParam> 
 
