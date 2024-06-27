@@ -94,7 +94,7 @@
                        </param>
                        <param>
                              <name>keepNums</name>
-                             <value>30d(可选值d天，m月份)</value>
+                             <value>30d(可选值d天，w周，m月份)</value>
 			     <!--- writeMechanism为time时，参数可配置数据保留间隔，默认30d即按天存储每天一个实例维持30个规模,
                                   30m即按月处理,每月一个实例维持30个规模 -->
                        </param>
