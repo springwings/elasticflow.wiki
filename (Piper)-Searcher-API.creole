@@ -19,7 +19,7 @@
 |showquery	|调试模式，进行分数和语句解释|	true/false	|None|
 |__stats	|返回实例（集群）状态|	true/false	|None|
 |__request_not_return|是否返回用户请求数据|	true/false	|None|
-
+|__highlight|是否返回高亮显示|	true/false	|None|
 
 
 ----
