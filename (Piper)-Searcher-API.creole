@@ -19,7 +19,7 @@
 |showquery	|调试模式，进行分数和语句解释|	true/false	|None|
 |__stats	|返回实例（集群）状态|	true/false	|None|
 |__request_not_return|是否返回用户请求数据|	true/false	|None| 
-|__highlightfield|高亮显示字段，逗号分隔|	field1,field2	|None|
+|__highlightfields|高亮显示字段，逗号分隔|	field1,field2	|None|
 |__highlighttag|高亮显示使用标签|	默认 em	|None|
 
 ----
