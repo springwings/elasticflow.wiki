@@ -42,7 +42,8 @@
 			<param>
 				<name>writeTo</name>
 				<value>写入位置</value>
-　　　　　　　　　　　　　　　　　　　<!-- resource中的资源名称（当使用time写机制支持多源均衡写入，此时可以配置多个资源使用","分隔）-->　　　　　　　　　　　　　　　　　　　
+				<type>类型（如mysql，表示该任务可支持的写端类型）</type>
+　　　　　　　　　　　　　        <!-- resource中的资源名称（当使用time写机制支持多源均衡写入，此时可以配置多个资源使用","分隔）-->　　　　　　　　　　　　　　　　　　　
 			</param>
 			<param>
 				<name>referenceInstance</name>
@@ -74,6 +75,7 @@
 			<param> 
 				<name>readFrom</name> 
 				<value>读取位置</value> 
+				<type>类型（如mysql，表示该任务可支持的读端类型）</type>
 			</param>
                         <param>
 				<name>readerPoolShareAlias</name>
