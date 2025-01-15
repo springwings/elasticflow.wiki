@@ -43,9 +43,9 @@
 ----
 5 ** 聚合查询 facet与facet_ext特种参数** 
 ---- 
-|参数字段	|作用	|示例|
-|facet	|聚合参数，函数:返回名称:字段名	|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1，可自定义传入如，topHits:0:(DEF(sort=id;size=1;...))|
-|facet_ext|	聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|	facet_ext=size:10,order:field desc|
+|参数字段|名称	|说明	|示例|
+|facet	|聚合参数|函数:返回名称:字段名	|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1，可自定义传入如，topHits:0:(DEF(sort=id;size=1;...))|
+|facet_ext|	聚合扩展参数|size 返回的分组数，start起始位置 order 聚合排序字段|	facet_ext=size:10,order:field desc|
  
 
 ----
